@@ -1,0 +1,1076 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>外研版英语二年级 · 口语开口训练舱</title><style>
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;
+  background:#FFF9F2;color:#2C2417;line-height:1.75;font-size:16px}
+.wrap{max-width:860px;margin:0 auto;padding:20px 16px 60px}
+#gate{position:fixed;inset:0;background:#FFF9F2;z-index:9999;display:flex;align-items:center;justify-content:center;padding:20px}
+#gate .box{background:#fff;border:3px solid #2C2417;border-radius:18px;padding:32px 26px;max-width:400px;width:100%;text-align:center;box-shadow:6px 6px 0 #FFD166}
+#gate h2{margin:0 0 10px;font-size:20px}
+#gate p{color:#7A6A55;font-size:14px;margin:0 0 18px}
+#gate input{width:100%;padding:12px;border:2px solid #2C2417;border-radius:10px;font-size:16px;outline:none}
+#gate button{margin-top:14px;width:100%;padding:12px;background:#FF8FA3;border:2px solid #2C2417;border-radius:10px;
+  font-size:16px;font-weight:700;cursor:pointer;box-shadow:3px 3px 0 #2C2417}
+#gate button:active{transform:translate(2px,2px);box-shadow:1px 1px 0 #2C2417}
+.err{color:#E4572E;min-height:22px;margin-top:10px;font-size:14px}
+.hero{background:#FFD166;border:3px solid #2C2417;border-radius:18px;padding:22px;box-shadow:5px 5px 0 #2C2417;margin-bottom:18px}
+.hero h1{margin:0 0 6px;font-size:25px;line-height:1.3}
+.hero .tag{color:#6B5B45;font-size:15px}
+.chips{margin-top:12px;display:flex;flex-wrap:wrap;gap:6px}
+.chip{background:#fff;border:2px solid #2C2417;border-radius:999px;padding:3px 11px;font-size:13px}
+.toc{background:#fff;border:3px solid #2C2417;border-radius:14px;padding:14px 16px;margin-bottom:18px}
+.toc b{display:block;margin-bottom:8px}
+.toc-links{display:flex;flex-wrap:wrap;gap:8px}
+.toc-links a{color:#2C2417;text-decoration:none;font-size:13.5px;background:#FFF3D6;border:1.5px solid #2C2417;
+  border-radius:8px;padding:3px 9px}
+.card{background:#fff;border:3px solid #2C2417;border-radius:16px;padding:18px;margin-bottom:18px;
+  box-shadow:4px 4px 0 #FFD166}
+.card h2{margin:0 0 4px;font-size:20px}
+.card .en{color:#7A6A55;font-size:14px;margin-bottom:4px}
+.card .goal{background:#FFF3D6;border-radius:10px;padding:9px 12px;font-size:14.5px;margin:10px 0}
+h3{font-size:16px;margin:18px 0 8px;padding-left:9px;border-left:5px solid #FF8FA3}
+.vocab{display:flex;flex-wrap:wrap;gap:7px}
+.vocab span{background:#F6F1E7;border:1.5px solid #2C2417;border-radius:8px;padding:3px 9px;font-size:13.5px}
+.vocab span i{color:#7A6A55;font-style:normal;font-size:12.5px}
+ol.sent{margin:0;padding-left:22px}
+ol.sent li{margin-bottom:7px}
+ol.sent .zh{color:#7A6A55;font-size:14px}
+.dlg .line{margin-bottom:9px;padding:8px 11px;border-radius:10px;background:#F6F1E7}
+.dlg .line.me{background:#FFE3E8}
+.dlg .role{font-size:12.5px;color:#7A6A55;margin-bottom:2px}
+.dlg .zh{color:#7A6A55;font-size:14px}
+table{width:100%;border-collapse:collapse;font-size:14px;margin:8px 0}
+th,td{border:1.5px solid #2C2417;padding:6px 9px;text-align:left;vertical-align:top}
+th{background:#FFD166}
+details{background:#FBF7EF;border:2px solid #2C2417;border-radius:12px;padding:0;margin:10px 0}
+details summary{cursor:pointer;padding:10px 13px;font-weight:700;font-size:15px;list-style:none}
+details summary::-webkit-details-marker{display:none}
+details summary::before{content:"▸ ";color:#FF8FA3}
+details[open] summary::before{content:"▾ "}
+details .body{padding:2px 14px 14px;font-size:14.5px}
+.prompt{background:#2C2417;color:#FFF3D6;border-radius:12px;padding:13px;font-size:13.5px;white-space:pre-wrap;
+  font-family:ui-monospace,Menlo,Consolas,monospace;line-height:1.65}
+.copybtn{margin-top:9px;padding:7px 15px;background:#8AC926;border:2px solid #2C2417;border-radius:9px;
+  font-size:13.5px;font-weight:700;cursor:pointer;box-shadow:2px 2px 0 #2C2417}
+.copybtn:active{transform:translate(2px,2px);box-shadow:0 0 0 #2C2417}
+.media{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}
+.media video,.media .aud{flex:1 1 260px;min-width:0}
+.media video{width:100%;border:2px solid #2C2417;border-radius:10px;background:#000}
+.media audio{width:100%}
+.mlabel{font-size:12.5px;color:#7A6A55;margin-bottom:4px}
+.sect{background:#FFE3E8;border:3px solid #2C2417;border-radius:16px;padding:18px;margin:20px 0;box-shadow:4px 4px 0 #8AC926}
+.sect h2{margin:0 0 10px;font-size:21px}
+.note{background:#FFF3D6;border-left:5px solid #FFD166;border-radius:8px;padding:9px 12px;font-size:14px;margin:10px 0}
+footer{text-align:center;color:#7A6A55;font-size:13px;margin-top:30px;padding-top:16px;border-top:2px dashed #D9CFBC}
+.toast{position:fixed;left:50%;bottom:30px;transform:translateX(-50%);background:#2C2417;color:#fff;
+  padding:10px 20px;border-radius:999px;font-size:14px;opacity:0;pointer-events:none;transition:opacity .25s}
+.toast.on{opacity:1}
+@media(max-width:680px){body{font-size:15.5px}.hero h1{font-size:21px}}
+</style></head><body>
+<div id="gate">
+  <div class="box">
+    <h2>🔐 请输入访问密码</h2>
+    <p>购买后密码会单独发给你。本页为私有交付页，请勿外传。</p>
+    <input id="pw" type="password" placeholder="输入密码" autocomplete="off">
+    <button onclick="tryGate()">进入产品</button>
+    <div class="err" id="err"></div>
+  </div>
+</div>
+<script>
+/* 校验值只存不可逆的加盐 SHA-256，页面内不含密码明文、也不含可逆编码 */
+const SALT="6d1a026d9f305bd1", HASH="3d2e4c57c2ef3b2efc1b04447e2da3610a6644862c07c81663314fc641787b71";
+async function sha256(t){
+  const b=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(t));
+  return Array.from(new Uint8Array(b)).map(x=>x.toString(16).padStart(2,"0")).join("");
+}
+function unlock(){document.getElementById("gate").style.display="none";
+  try{sessionStorage.setItem("sk_product_38", "1");}catch(e){}}
+async function tryGate(){
+  const v=document.getElementById("pw").value;
+  if(await sha256(SALT+":"+v)===HASH){unlock();}
+  else{document.getElementById("err").textContent="密码错误，请核对后重试。";}
+}
+document.getElementById("pw").addEventListener("keydown",function(e){if(e.key==="Enter")tryGate();});
+try{if(sessionStorage.getItem("sk_product_38")==="1"){document.getElementById("gate").style.display="none";}}catch(e){}
+</script>
+
+<div class="wrap">
+<header class="hero">
+<h1>外研版英语二年级 · 口语开口训练舱</h1>
+<div class="tag">从蹦单词到说整句，二年级开口更进一步</div>
+<div class="chips"><span class="chip">外研版</span><span class="chip">二年级</span><span class="chip">句子进阶</span><span class="chip">豆包陪练</span></div>
+</header>
+<nav class="toc"><b>📑 本页目录</b><div class="toc-links">
+<a href="#intro">📖 这是什么</a><a href="#howto">🚀 怎么用</a>
+<a href="#u1">单元1 天气</a>
+<a href="#u2">单元2 季节</a>
+<a href="#u3">单元3 我的学校</a>
+<a href="#u4">单元4 衣物</a>
+<a href="#u5">单元5 食物与饮料</a>
+<a href="#u6">单元6 它在哪儿</a>
+<a href="#u7">单元7 运动</a>
+<a href="#u8">单元8 节日</a>
+<a href="#placement">🎯 口语诊断与分级</a><a href="#project">🗺️ 主题口语项目</a>
+<a href="#feedback">💬 口语反馈助手</a><a href="#prompts">🤖 豆包指令包</a>
+</div></nav>
+<div class="card" id="intro"><h2>这是什么？</h2><p>专为外研版（新标准）二年级孩子设计的英语开口训练舱。8 个生活单元，每单元 8 句核心句、1 段真实对话、1 个看图说话任务、1 个原创小故事，全部配豆包陪练指令。孩子不仅能回答，还能问一句、补一句，每天 10 分钟，把课堂英语变成能用的话。</p><h3>适合谁</h3><p></p></div>
+<div class="card" id="howto"><h2>怎么用（3 步）</h2><ol class="sent"><li>打开本页，选一个单元</li><li>先跟读 8 句核心句，再看着中文说出英文</li><li>复制该单元的豆包指令，让豆包当陪练，孩子开口回答并追问一句</li></ol></div>
+<div class="card" id="u1">
+<h2>单元 1 · 天气</h2>
+<div class="en">Weather</div>
+<div class="goal"><b>目标：</b>会描述天气、根据天气说出该做什么</div>
+<div class="media">
+<div class="aud"><div class="mlabel">🎬 示例视频</div><video controls preload="none" poster="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'/%3E"><source src="media/unit01.mp4" type="video/mp4"></video></div>
+<div class="aud"><div class="mlabel">🎧 示例对话音频</div><audio controls preload="none" src="media/unit01.mp3"></audio></div>
+</div>
+<h3>🔑 核心句（关键练习）</h3><ol class="sent">
+<li>What is the weather like today?<div class="zh">今天天气怎么样？</div></li>
+<li>It is sunny and warm today.<div class="zh">今天阳光很好，很暖和。</div></li>
+<li>It is rainy. Please take your umbrella.<div class="zh">下雨了。请带上你的伞。</div></li>
+<li>It is windy. Let us fly a kite.<div class="zh">有风。我们去放风筝吧。</div></li>
+<li>It is cold today. Put on your coat.<div class="zh">今天很冷。穿上外套。</div></li>
+<li>It is snowy! Let us make a snowman.<div class="zh">下雪了！我们堆雪人吧。</div></li>
+<li>I like sunny days very much.<div class="zh">我非常喜欢晴天。</div></li>
+<li>It is hot. Can I have some water?<div class="zh">天很热。我能喝点水吗？</div></li>
+</ol>
+<h3>📚 本单元词汇</h3><div class="vocab">
+<span>sunny <i>晴朗的</i></span>
+<span>rainy <i>下雨的</i></span>
+<span>windy <i>有风的</i></span>
+<span>cloudy <i>多云的</i></span>
+<span>snowy <i>下雪的</i></span>
+<span>hot <i>热的</i></span>
+<span>cold <i>冷的</i></span>
+<span>weather <i>天气</i></span>
+<span>umbrella <i>雨伞</i></span>
+</div>
+<details><summary>词汇例句</summary><div class="body"><ol class="sent">
+<li>It is sunny today.</li>
+<li>It is rainy today.</li>
+<li>It is windy outside.</li>
+<li>It is cloudy this morning.</li>
+<li>It is snowy today.</li>
+<li>It is hot today.</li>
+<li>It is cold outside.</li>
+<li>What is the weather like?</li>
+<li>Take your umbrella, please.</li>
+</ol></div></details>
+<h3>💬 情景对话</h3><div class="dlg">
+<div class="line"><div class="role">Mum</div>Daming, what is the weather like today?<div class="zh">大明，今天天气怎么样？</div></div>
+<div class="line me"><div class="role">Daming</div>It is rainy, Mum.<div class="zh">妈妈，下雨了。</div></div>
+<div class="line"><div class="role">Mum</div>Please take your umbrella and your raincoat.<div class="zh">带上伞和雨衣。</div></div>
+<div class="line me"><div class="role">Daming</div>OK. I do not like rainy days.<div class="zh">好的。我不喜欢雨天。</div></div>
+<div class="line"><div class="role">Mum</div>What weather do you like then?<div class="zh">那你喜欢什么天气？</div></div>
+<div class="line me"><div class="role">Daming</div>I like sunny days. We can play outside.<div class="zh">我喜欢晴天。我们可以出去玩。</div></div>
+<div class="line"><div class="role">Mum</div>Maybe tomorrow will be sunny again.<div class="zh">明天可能又会放晴。</div></div>
+<div class="line me"><div class="role">Daming</div>Great! Let us fly my new kite.<div class="zh">太好了！我们去放我的新风筝吧。</div></div>
+</div>
+<details><summary>🖼️ 看图说话任务（P1–P5 分层）</summary><div class="body">
+<div style="text-align:center;margin:12px 0"><img src="img/unit01.svg" alt="单元1看图说话示意图" style="max-width:100%;border:2px solid #EADFB8;border-radius:12px;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.08)"></div>
+<div class="note"><b>图片描述：</b>一条雨中的街道：一个孩子撑着蓝伞，另一个孩子穿着黄雨衣，地上有一个水坑，路边的小树被风吹弯了，天上飘着大片乌云。</div>
+<table><tr><th>可见事实</th><th>合理推断</th></tr>
+<tr><td>一个孩子撑着一把伞</td><td>Maybe it is raining, because the ground looks wet.</td></tr>
+<tr><td>另一个孩子穿着黄色雨衣</td><td>The children might be on their way to school.</td></tr>
+<tr><td>地上有一个水坑</td><td></td></tr>
+<tr><td>路边的小树被风吹弯了</td><td></td></tr>
+<tr><td>天上有很多乌云</td><td></td></tr>
+</table>
+<div class="note"><b>个人联想：</b>What do you do on rainy days?</div>
+<div class="note"><b>无法确认：</b>看不出雨大不大，也看不出他们要去哪儿</div>
+<div class="note"><b>本单元语言点：</b>It is ___ today. / What is the weather like?</div>
+<div class="note"><b>观察路线：</b></div>
+<table><tr><th>层级</th><th>任务要求</th></tr>
+<tr><td><b>P1</b></td><td>说出看到的人和东西：a boy、an umbrella、a raincoat、a puddle</td></tr>
+<tr><td><b>P2</b></td><td>用句框说 3-4 句：I can see ___. / It is ___ today.</td></tr>
+<tr><td><b>P3</b></td><td>只看关键词 rain / umbrella / raincoat / wind / puddle，说 5-6 句</td></tr>
+<tr><td><b>P4</b></td><td>按&quot;天—树—地面—人&quot;的顺序说 6-8 句，用上 and 和一个 Maybe</td></tr>
+<tr><td><b>P5</b></td><td>独立说完，再回答两个追问：What is the weather like? What do you take on rainy days?</td></tr>
+</table>
+<div class="note"><b>句框：</b>It is ___ today.<br>I can see a ___.<br>The boy is wearing ___.<br>I think it is ___, because ___.</div>
+<div class="note"><b>提问阶梯：</b>What can you see in this street?<br>What is the weather like?<br>What is the boy wearing?<br>Why do you think it is raining?<br>What do you take when it rains?</div>
+<table><tr><th>维度</th><th>达标</th><th>需要支持</th></tr>
+<tr><td>事实准确</td><td>说的都是图里能看到的细节</td><td>凭空加图里没有的东西</td></tr>
+<tr><td>顺序清楚</td><td>按从上到下或由远及近说</td><td>想到哪说到哪</td></tr>
+<tr><td>句子完整</td><td>用 It is... / I can see... 完整句</td><td>只说天气单词</td></tr>
+<tr><td>推断有证据</td><td>用 Maybe 或 because 说明理由</td><td>直接下结论不给理由</td></tr>
+</table></div></details>
+<details><summary>📖 故事复述与表达（L1–L5 支架）</summary><div class="body">
+<div class="note"><b>The Rainy Morning</b><br>Daming looks out of the window.<br>It is raining hard.<br>He puts on his raincoat.<br>He takes his blue umbrella.<br>He walks carefully past the puddles.<br>His shoes are still dry.<br>He smiles at his mum.</div>
+<div class="note"><b>中文大意：</b>大明往窗外看，雨下得很大。他穿上雨衣，拿上蓝伞，小心地绕过一个个水坑。到了学校鞋还是干的，他冲妈妈笑了。</div>
+<table><tr><th>故事地图</th><th>内容</th></tr>
+<tr><td>人物与情境</td><td>大明</td></tr>
+<tr><td>想要什么</td><td>想干干净净地到学校</td></tr>
+<tr><td>遇到问题</td><td>雨很大，路上全是水坑</td></tr>
+<tr><td>如何解决</td><td>穿上雨衣、带上伞，绕开水坑走</td></tr>
+<tr><td>结果与变化</td><td>鞋没湿，他很得意</td></tr>
+</table>
+<div class="note"><b>事件顺序：</b>Daming looks out of the window. → He puts on his raincoat. → He takes his blue umbrella. → He walks past the puddles. → His shoes are still dry.</div>
+<div class="note"><b>排序练习（顺序已打乱）：</b>His shoes are still dry.<br>Daming looks out of the window.<br>He walks past the puddles.<br>He puts on his raincoat.</div>
+<div class="note"><b>关键词：</b>raining / raincoat / umbrella / puddle / dry / school</div>
+<table><tr><th>支架</th><th>做法</th></tr>
+<tr><td><b>L1</b></td><td>看着故事图，跟着老师说关键句：It is raining hard.</td></tr>
+<tr><td><b>L2</b></td><td>看着图，用句框补全：He puts on his ___. He takes his ___.</td></tr>
+<tr><td><b>L3</b></td><td>只看关键词 raining / raincoat / umbrella / puddle / dry，按顺序说完整句</td></tr>
+<tr><td><b>L4</b></td><td>看着故事地图（人物—想做什么—问题—结果）自己讲一遍</td></tr>
+<tr><td><b>L5</b></td><td>只看标题《The Rainy Morning》独立复述，并加一个自己的细节</td></tr>
+</table>
+<div class="note"><b>连接词句框：</b>First, Daming looks out of ___.<br>Then, he puts on ___.<br>After that, he walks past ___.<br>Finally, his shoes are ___.</div>
+<div class="note"><b>迁移表达：</b><br>换视角：换成那把蓝伞的视角讲：I am a blue umbrella. Daming takes me today.<br>说感受：大明为什么冲妈妈笑了？找一句证据<br>新结局：如果半路上太阳出来了，故事会怎么变？</div>
+</div></details>
+<h3>🤖 豆包陪练指令（本单元）</h3>
+<div class="prompt" id="db1">请你扮演一位爱聊天的小伙伴，和我二年级的孩子练习&quot;说天气&quot;。规则：1）先问 What is the weather like today? 让他用 It is... 回答；2）他答对先用中文夸具体的地方，再追问 What do you take? / What can you do?；3）他答不出先给中文提示，还不行就给完整句跟读两遍；4）把 sunny / rainy / windy / snowy 四种天气轮着问一遍；5）最后让他自己说一句&quot;明天是什么天气，我要带什么&quot;；6）全程不批评、不纠错音，只鼓励开口。</div>
+<button class="copybtn" onclick='cp(document.getElementById("db1").innerText,this)'>复制这段指令</button>
+</div>
+<div class="card" id="u2">
+<h2>单元 2 · 季节</h2>
+<div class="en">Seasons</div>
+<div class="goal"><b>目标：</b>会说出四季的名字、说出自己喜欢的季节和理由</div>
+<div class="media">
+<div class="aud"><div class="mlabel">🎬 示例视频</div><video controls preload="none" poster="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'/%3E"><source src="media/unit02.mp4" type="video/mp4"></video></div>
+<div class="aud"><div class="mlabel">🎧 示例对话音频</div><audio controls preload="none" src="media/unit02.mp3"></audio></div>
+</div>
+<h3>🔑 核心句（关键练习）</h3><ol class="sent">
+<li>There are four seasons in a year.<div class="zh">一年有四个季节。</div></li>
+<li>Spring is warm. Flowers come out.<div class="zh">春天很暖和。花开了。</div></li>
+<li>Summer is hot. I swim a lot.<div class="zh">夏天很热。我常常游泳。</div></li>
+<li>Autumn is cool. The leaves turn yellow.<div class="zh">秋天很凉爽。树叶变黄了。</div></li>
+<li>Winter is cold. We wear thick coats.<div class="zh">冬天很冷。我们穿厚外套。</div></li>
+<li>Which season do you like best?<div class="zh">你最喜欢哪个季节？</div></li>
+<li>I like autumn because it is cool.<div class="zh">我喜欢秋天，因为它很凉爽。</div></li>
+<li>My favourite season is winter.<div class="zh">我最喜欢的季节是冬天。</div></li>
+</ol>
+<h3>📚 本单元词汇</h3><div class="vocab">
+<span>spring <i>春天</i></span>
+<span>summer <i>夏天</i></span>
+<span>autumn <i>秋天</i></span>
+<span>winter <i>冬天</i></span>
+<span>season <i>季节</i></span>
+<span>leaf <i>树叶</i></span>
+<span>snow <i>雪</i></span>
+<span>flower <i>花</i></span>
+<span>year <i>年</i></span>
+</div>
+<details><summary>词汇例句</summary><div class="body"><ol class="sent">
+<li>Spring is warm and green.</li>
+<li>Summer is hot and long.</li>
+<li>Autumn is cool and yellow.</li>
+<li>Winter is cold and white.</li>
+<li>Which season do you like?</li>
+<li>The leaves turn yellow.</li>
+<li>I like playing in the snow.</li>
+<li>Flowers come out in spring.</li>
+<li>There are four seasons in a year.</li>
+</ol></div></details>
+<h3>💬 情景对话</h3><div class="dlg">
+<div class="line"><div class="role">Amy</div>Lingling, which season do you like?<div class="zh">玲玲，你喜欢哪个季节？</div></div>
+<div class="line me"><div class="role">Lingling</div>I like spring. It is warm.<div class="zh">我喜欢春天。它很暖和。</div></div>
+<div class="line"><div class="role">Amy</div>What can you do in spring?<div class="zh">春天你能做什么？</div></div>
+<div class="line me"><div class="role">Lingling</div>I can fly a kite with my dad.<div class="zh">我可以和爸爸放风筝。</div></div>
+<div class="line"><div class="role">Amy</div>I like winter. I can make a snowman.<div class="zh">我喜欢冬天。我可以堆雪人。</div></div>
+<div class="line me"><div class="role">Lingling</div>That sounds fun. Is it very cold?<div class="zh">听起来很有意思。会很冷吗？</div></div>
+<div class="line"><div class="role">Amy</div>Yes, but we wear thick coats.<div class="zh">会，不过我们穿厚外套。</div></div>
+<div class="line me"><div class="role">Lingling</div>Every season is fun, I think.<div class="zh">我觉得每个季节都很有意思。</div></div>
+</div>
+<details><summary>🖼️ 看图说话任务（P1–P5 分层）</summary><div class="body">
+<div style="text-align:center;margin:12px 0"><img src="img/unit02.svg" alt="单元2看图说话示意图" style="max-width:100%;border:2px solid #EADFB8;border-radius:12px;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.08)"></div>
+<div class="note"><b>图片描述：</b>四格图画：第一格是开花的春天，第二格是孩子在游泳的夏天，第三格是满地黄叶的秋天，第四格是有雪人的冬天，每格下面写着一个季节的名字。</div>
+<table><tr><th>可见事实</th><th>合理推断</th></tr>
+<tr><td>第一格里有许多花和绿树</td><td>Maybe the pictures show the four seasons in order.</td></tr>
+<tr><td>第二格里有一个孩子在游泳</td><td>The child in the water might feel nice and cool.</td></tr>
+<tr><td>第三格的地上铺着黄叶</td><td></td></tr>
+<tr><td>第四格里有一个雪人</td><td></td></tr>
+<tr><td>每格下面写着一个季节的名字</td><td></td></tr>
+</table>
+<div class="note"><b>个人联想：</b>Which season do you like best? Why?</div>
+<div class="note"><b>无法确认：</b>看不出这是哪个地方，也看不出具体是哪个月份</div>
+<div class="note"><b>本单元语言点：</b>I like ___ because... / It is ___.</div>
+<div class="note"><b>观察路线：</b></div>
+<table><tr><th>层级</th><th>任务要求</th></tr>
+<tr><td><b>P1</b></td><td>说出四个季节：spring、summer、autumn、winter</td></tr>
+<tr><td><b>P2</b></td><td>用句框说 3-4 句：In ___, it is ___. / I can see ___.</td></tr>
+<tr><td><b>P3</b></td><td>只看关键词 spring / summer / autumn / winter / leaves / snow，说 5-6 句</td></tr>
+<tr><td><b>P4</b></td><td>按&quot;春—夏—秋—冬&quot;的顺序说 6-8 句，用上 and 和一个 Maybe</td></tr>
+<tr><td><b>P5</b></td><td>独立说完，再回答两个追问：Which season do you like? Why?</td></tr>
+</table>
+<div class="note"><b>句框：</b>In ___, it is ___.<br>I can see ___ in the picture.<br>The leaves are ___.<br>I like ___ because ___.</div>
+<div class="note"><b>提问阶梯：</b>What can you see in each picture?<br>Which picture shows winter? How do you know?<br>What can you do in summer?<br>Why do the leaves turn yellow?<br>Which season do you like best? Why?</div>
+<table><tr><th>维度</th><th>达标</th><th>需要支持</th></tr>
+<tr><td>事实准确</td><td>说的都是图里能看到的东西</td><td>把四格的顺序或内容说错</td></tr>
+<tr><td>顺序清楚</td><td>按季节顺序说</td><td>跳着说，听的人跟不上</td></tr>
+<tr><td>句子完整</td><td>用 In spring, it is... 完整句</td><td>只说季节单词</td></tr>
+<tr><td>推断有证据</td><td>用 Maybe 加理由</td><td>直接下结论</td></tr>
+</table></div></details>
+<details><summary>📖 故事复述与表达（L1–L5 支架）</summary><div class="body">
+<div class="note"><b>A Year in the Garden</b><br>There is a small garden behind our school.<br>In spring, green leaves come out.<br>In summer, red flowers open.<br>In autumn, the leaves turn yellow and fall.<br>In winter, white snow covers everything.<br>The garden is beautiful all year.</div>
+<div class="note"><b>中文大意：</b>学校后面有一座小花园。春天绿叶长出来，夏天红花开放，秋天叶子变黄落下，冬天白雪盖住一切。这座花园一年到头都好看。</div>
+<table><tr><th>故事地图</th><th>内容</th></tr>
+<tr><td>人物与情境</td><td>一座小花园</td></tr>
+<tr><td>想要什么</td><td>想一年四季都被人喜欢</td></tr>
+<tr><td>遇到问题</td><td>每个季节的样子完全不同</td></tr>
+<tr><td>如何解决</td><td>春天发芽、夏天开花、秋天落叶、冬天盖雪</td></tr>
+<tr><td>结果与变化</td><td>一年到头都有不一样的美</td></tr>
+</table>
+<div class="note"><b>事件顺序：</b>In spring, green leaves come out. → In summer, red flowers open. → In autumn, the leaves turn yellow. → In winter, snow covers the garden. → The garden is beautiful all year.</div>
+<div class="note"><b>排序练习（顺序已打乱）：</b>In winter, snow covers the garden.<br>In spring, green leaves come out.<br>In autumn, the leaves turn yellow.<br>In summer, red flowers open.</div>
+<div class="note"><b>关键词：</b>garden / spring / summer / autumn / winter / beautiful</div>
+<table><tr><th>支架</th><th>做法</th></tr>
+<tr><td><b>L1</b></td><td>看着四格图，跟读关键句：In spring, green leaves come out.</td></tr>
+<tr><td><b>L2</b></td><td>用句框补季节和变化：In ___, the leaves turn ___.</td></tr>
+<tr><td><b>L3</b></td><td>只看关键词 garden / spring / summer / autumn / winter 按顺序说完整句</td></tr>
+<tr><td><b>L4</b></td><td>看故事地图讲一遍</td></tr>
+<tr><td><b>L5</b></td><td>只看标题独立讲，并说出自己最喜欢哪个季节</td></tr>
+</table>
+<div class="note"><b>连接词句框：</b>First, in spring, ___.<br>Then, in summer, ___.<br>After that, in autumn, ___.<br>Finally, in winter, ___.</div>
+<div class="note"><b>迁移表达：</b><br>换视角：换成花园里那棵树的视角讲：I am a tree. In autumn my leaves turn yellow.<br>说感受：为什么说花园一年到头都好看？找一句证据<br>新结局：如果一年只有夏天，故事会怎么变？</div>
+</div></details>
+<h3>🤖 豆包陪练指令（本单元）</h3>
+<div class="prompt" id="db2">请你扮演一位喜欢聊天的小伙伴，和我二年级的孩子练习&quot;说季节&quot;。规则：1）先问 Which season do you like?；2）他回答后一定追问 Why?，鼓励他用 because 说出理由；3）他答不出先给中文提示，比如&quot;因为可以堆雪人&quot;，再帮他把句子说完整；4）四个季节轮着问一遍；5）最后让他自己说一句&quot;我喜欢……，因为……&quot;；6）全程中文辅助，不纠错音，只鼓励开口。</div>
+<button class="copybtn" onclick='cp(document.getElementById("db2").innerText,this)'>复制这段指令</button>
+</div>
+<div class="card" id="u3">
+<h2>单元 3 · 我的学校</h2>
+<div class="en">My School</div>
+<div class="goal"><b>目标：</b>会说出学校里的场所、问路和为别人指路</div>
+<div class="media">
+<div class="aud"><div class="mlabel">🎬 示例视频</div><video controls preload="none" poster="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'/%3E"><source src="media/unit03.mp4" type="video/mp4"></video></div>
+<div class="aud"><div class="mlabel">🎧 示例对话音频</div><audio controls preload="none" src="media/unit03.mp3"></audio></div>
+</div>
+<h3>🔑 核心句（关键练习）</h3><ol class="sent">
+<li>This is my school. It is big.<div class="zh">这是我的学校。它很大。</div></li>
+<li>Our classroom is on the second floor.<div class="zh">我们的教室在二楼。</div></li>
+<li>We read books in the library.<div class="zh">我们在图书馆看书。</div></li>
+<li>We play football on the playground.<div class="zh">我们在操场踢足球。</div></li>
+<li>We have lunch in the canteen at twelve.<div class="zh">我们十二点在食堂吃午饭。</div></li>
+<li>Where is the teachers&#x27; office?<div class="zh">教师办公室在哪儿？</div></li>
+<li>It is next to the library.<div class="zh">它在图书馆旁边。</div></li>
+<li>My favourite subject is English.<div class="zh">我最喜欢的科目是英语。</div></li>
+</ol>
+<h3>📚 本单元词汇</h3><div class="vocab">
+<span>school <i>学校</i></span>
+<span>classroom <i>教室</i></span>
+<span>library <i>图书馆</i></span>
+<span>playground <i>操场</i></span>
+<span>canteen <i>食堂</i></span>
+<span>office <i>办公室</i></span>
+<span>floor <i>楼层</i></span>
+<span>subject <i>科目</i></span>
+<span>classmate <i>同学</i></span>
+</div>
+<details><summary>词汇例句</summary><div class="body"><ol class="sent">
+<li>I go to school every day.</li>
+<li>Our classroom is on the second floor.</li>
+<li>We read books in the library.</li>
+<li>We play football on the playground.</li>
+<li>We have lunch in the canteen.</li>
+<li>The teachers&#x27; office is over there.</li>
+<li>My classroom is on the first floor.</li>
+<li>My favourite subject is English.</li>
+<li>My classmates are very friendly.</li>
+</ol></div></details>
+<h3>💬 情景对话</h3><div class="dlg">
+<div class="line"><div class="role">Sam</div>Hello! Are you new here?<div class="zh">你好！你是新来的吗？</div></div>
+<div class="line me"><div class="role">Amy</div>Yes. Where is the library, please?<div class="zh">是的。请问图书馆在哪儿？</div></div>
+<div class="line"><div class="role">Sam</div>It is on the first floor.<div class="zh">在一楼。</div></div>
+<div class="line me"><div class="role">Amy</div>Thank you. Where is the playground?<div class="zh">谢谢。操场在哪儿？</div></div>
+<div class="line"><div class="role">Sam</div>It is behind the classroom building.<div class="zh">在教学楼后面。</div></div>
+<div class="line me"><div class="role">Amy</div>Do you have lunch at school?<div class="zh">你在学校吃午饭吗？</div></div>
+<div class="line"><div class="role">Sam</div>Yes. The canteen is next to the playground.<div class="zh">吃。食堂在操场旁边。</div></div>
+<div class="line me"><div class="role">Amy</div>Thank you. You are very kind.<div class="zh">谢谢你。你真好。</div></div>
+</div>
+<details><summary>🖼️ 看图说话任务（P1–P5 分层）</summary><div class="body">
+<div style="text-align:center;margin:12px 0"><img src="img/unit03.svg" alt="单元3看图说话示意图" style="max-width:100%;border:2px solid #EADFB8;border-radius:12px;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.08)"></div>
+<div class="note"><b>图片描述：</b>一座校园：中间有一栋三层的教学楼，楼后面是一个大操场，操场上有孩子在踢足球；左边有一栋矮一点的小楼，门口立着一块指示牌；两个学生站在楼前说话。</div>
+<table><tr><th>可见事实</th><th>合理推断</th></tr>
+<tr><td>中间有一栋三层的教学楼</td><td>Maybe it is break time, because children are playing on the playground.</td></tr>
+<tr><td>操场上有人正在踢足球</td><td>The small building might be the library.</td></tr>
+<tr><td>左边有一栋矮一点的小楼</td><td></td></tr>
+<tr><td>小楼门口立着一块指示牌</td><td></td></tr>
+<tr><td>两个学生站在楼前说话</td><td></td></tr>
+</table>
+<div class="note"><b>个人联想：</b>What is your favourite place in your school?</div>
+<div class="note"><b>无法确认：</b>看不出指示牌上写了什么，也看不出楼里有几间教室</div>
+<div class="note"><b>本单元语言点：</b>Where is...? / It is on the ___ floor.</div>
+<div class="note"><b>观察路线：</b></div>
+<table><tr><th>层级</th><th>任务要求</th></tr>
+<tr><td><b>P1</b></td><td>说出校园里的场所：classroom、library、playground、canteen、office</td></tr>
+<tr><td><b>P2</b></td><td>用句框说 3-4 句：This is the ___. / It is ___ the ___.</td></tr>
+<tr><td><b>P3</b></td><td>只看关键词 building / playground / library / canteen / football，说 5-6 句</td></tr>
+<tr><td><b>P4</b></td><td>按&quot;中间—后面—左边—人&quot;的顺序说 6-8 句，加一个 Maybe</td></tr>
+<tr><td><b>P5</b></td><td>独立说完，再回答两个追问：Where is your classroom? What do you do on the playground?</td></tr>
+</table>
+<div class="note"><b>句框：</b>This is the ___.<br>It is on the ___ floor.<br>It is behind / next to the ___.<br>Maybe the small building is ___.</div>
+<div class="note"><b>提问阶梯：</b>What places can you see?<br>Where is the playground?<br>What are the children doing?<br>Which building is the library? Why do you think so?<br>Where is your classroom in your school?</div>
+<table><tr><th>维度</th><th>达标</th><th>需要支持</th></tr>
+<tr><td>事实准确</td><td>说的都是图里能看到的场所</td><td>凭空加图里没有的楼</td></tr>
+<tr><td>顺序清楚</td><td>按空间顺序说</td><td>东一句西一句</td></tr>
+<tr><td>句子完整</td><td>用 It is on / behind 完整句</td><td>只说场所单词</td></tr>
+<tr><td>推断有证据</td><td>用 Maybe 说明理由</td><td>直接说&quot;那就是图书馆&quot;</td></tr>
+</table></div></details>
+<details><summary>📖 故事复述与表达（L1–L5 支架）</summary><div class="body">
+<div class="note"><b>The New Girl</b><br>Amy is new at this school.<br>She can not find the library.<br>She sees a boy and asks him.<br>The boy says, &quot;Follow me.&quot;<br>They walk together and find it.<br>Amy smiles and says thank you.<br>They become good friends.</div>
+<div class="note"><b>中文大意：</b>艾米是这所学校的新生。她找不到图书馆，看到一个男孩就上前问路。男孩说&quot;跟我来&quot;，两个人一起走过去找到了。艾米笑着道谢，他们成了好朋友。</div>
+<table><tr><th>故事地图</th><th>内容</th></tr>
+<tr><td>人物与情境</td><td>新来的艾米</td></tr>
+<tr><td>想要什么</td><td>想找到图书馆</td></tr>
+<tr><td>遇到问题</td><td>校园太大，她转了两圈也没找到</td></tr>
+<tr><td>如何解决</td><td>鼓起勇气向一个男孩问路</td></tr>
+<tr><td>结果与变化</td><td>找到了图书馆，还交到一个朋友</td></tr>
+</table>
+<div class="note"><b>事件顺序：</b>Amy is new at the school. → She can not find the library. → She asks a boy for help. → He walks with her. → They find it together. → They become friends.</div>
+<div class="note"><b>排序练习（顺序已打乱）：</b>They become friends.<br>Amy is new at the school.<br>She asks a boy for help.<br>They find it together.</div>
+<div class="note"><b>关键词：</b>new / library / find / ask / help / together / friends</div>
+<table><tr><th>支架</th><th>做法</th></tr>
+<tr><td><b>L1</b></td><td>看着故事图，跟读关键句：She can not find the library.</td></tr>
+<tr><td><b>L2</b></td><td>用句框补全：She asks ___ for help. They find ___ together.</td></tr>
+<tr><td><b>L3</b></td><td>只看关键词 new / library / find / ask / friends 说完整句</td></tr>
+<tr><td><b>L4</b></td><td>看故事地图讲一遍</td></tr>
+<tr><td><b>L5</b></td><td>只看标题独立讲，并说说自己迷路时会怎么办</td></tr>
+</table>
+<div class="note"><b>连接词句框：</b>First, Amy is ___ at this school.<br>Then, she can not find ___.<br>After that, a boy ___.<br>Finally, they become ___.</div>
+<div class="note"><b>迁移表达：</b><br>换视角：换成男孩山姆的视角讲：A new girl asks me for help.<br>说感受：艾米最后为什么笑了？找一句证据<br>新结局：如果艾米不敢开口问路，故事会怎么变？</div>
+</div></details>
+<h3>🤖 豆包陪练指令（本单元）</h3>
+<div class="prompt" id="db3">请你扮演一位新来的同学，和我二年级的孩子练习&quot;校园问路&quot;。规则：1）你先开口问 Where is the...?，让孩子回答 It is on the ___ floor. / It is next to the ___；2）他答对先用中文夸，再换成他问你，你故意答得简单一点，让他追问；3）他卡住就给中文提示和句框；4）把 library / playground / canteen / teachers&#x27; office 四个地方轮着练一遍；5）最后让他介绍自己学校里最喜欢的一处地方；6）全程中文辅助，鼓励开口，不纠错音。</div>
+<button class="copybtn" onclick='cp(document.getElementById("db3").innerText,this)'>复制这段指令</button>
+</div>
+<div class="card" id="u4">
+<h2>单元 4 · 衣物</h2>
+<div class="en">Clothes</div>
+<div class="goal"><b>目标：</b>会说出衣物名称、在买衣服时试穿并表达大小</div>
+<div class="media">
+<div class="aud"><div class="mlabel">🎬 示例视频</div><video controls preload="none" poster="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'/%3E"><source src="media/unit04.mp4" type="video/mp4"></video></div>
+<div class="aud"><div class="mlabel">🎧 示例对话音频</div><audio controls preload="none" src="media/unit04.mp3"></audio></div>
+</div>
+<h3>🔑 核心句（关键练习）</h3><ol class="sent">
+<li>Put on your coat. It is cold.<div class="zh">穿上外套。天冷。</div></li>
+<li>My shoes are black and white.<div class="zh">我的鞋是黑白色的。</div></li>
+<li>I like this blue shirt very much.<div class="zh">我非常喜欢这件蓝衬衫。</div></li>
+<li>These trousers are too long for me.<div class="zh">这条裤子对我来说太长了。</div></li>
+<li>My socks are on the bed.<div class="zh">我的袜子在床上。</div></li>
+<li>Can I try this hat on?<div class="zh">我能试戴这顶帽子吗？</div></li>
+<li>What size do you wear, please?<div class="zh">请问你穿多大号？</div></li>
+<li>This scarf is warm. Thank you, Mum.<div class="zh">这条围巾很暖和。谢谢妈妈。</div></li>
+</ol>
+<h3>📚 本单元词汇</h3><div class="vocab">
+<span>coat <i>外套</i></span>
+<span>hat <i>帽子</i></span>
+<span>scarf <i>围巾</i></span>
+<span>shoes <i>鞋子</i></span>
+<span>socks <i>袜子</i></span>
+<span>trousers <i>裤子</i></span>
+<span>shirt <i>衬衫</i></span>
+<span>dress <i>连衣裙</i></span>
+<span>size <i>尺码</i></span>
+</div>
+<details><summary>词汇例句</summary><div class="body"><ol class="sent">
+<li>Put on your coat.</li>
+<li>My hat is red.</li>
+<li>This scarf is very warm.</li>
+<li>My shoes are black.</li>
+<li>Where are my socks?</li>
+<li>These trousers are too long.</li>
+<li>I like this blue shirt.</li>
+<li>Her dress is very pretty.</li>
+<li>What size do you wear?</li>
+</ol></div></details>
+<h3>💬 情景对话</h3><div class="dlg">
+<div class="line"><div class="role">Mum</div>Lingling, let us buy a new coat.<div class="zh">玲玲，我们买件新外套吧。</div></div>
+<div class="line me"><div class="role">Lingling</div>Great! I like this red one.<div class="zh">太好了！我喜欢这件红色的。</div></div>
+<div class="line"><div class="role">Mum</div>Can you try it on, please?<div class="zh">你能试穿一下吗？</div></div>
+<div class="line me"><div class="role">Lingling</div>It is too big for me.<div class="zh">对我来说太大了。</div></div>
+<div class="line"><div class="role">Mum</div>Try this smaller one, please.<div class="zh">请试试这件小一点的。</div></div>
+<div class="line me"><div class="role">Lingling</div>This one is just right.<div class="zh">这件刚刚好。</div></div>
+<div class="line"><div class="role">Mum</div>Do you like it?<div class="zh">你喜欢吗？</div></div>
+<div class="line me"><div class="role">Lingling</div>Yes! Thank you very much, Mum.<div class="zh">喜欢！非常感谢妈妈。</div></div>
+</div>
+<details><summary>🖼️ 看图说话任务（P1–P5 分层）</summary><div class="body">
+<div style="text-align:center;margin:12px 0"><img src="img/unit04.svg" alt="单元4看图说话示意图" style="max-width:100%;border:2px solid #EADFB8;border-radius:12px;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.08)"></div>
+<div class="note"><b>图片描述：</b>一家服装店里：架子上挂着一件厚外套、一条裙子和一件蓝衬衫，下面的鞋架上摆着一双黑鞋，一个女孩正对着镜子试戴一顶帽子。</div>
+<table><tr><th>可见事实</th><th>合理推断</th></tr>
+<tr><td>架子上挂着一件厚外套</td><td>Maybe it is a clothes shop, because there are many clothes on the shelves.</td></tr>
+<tr><td>旁边挂着一条裙子</td><td>The girl might be choosing a coat for cold days.</td></tr>
+<tr><td>还有一件蓝色的衬衫</td><td></td></tr>
+<tr><td>鞋架上摆着一双黑鞋</td><td></td></tr>
+<tr><td>一个女孩正对着镜子试戴帽子</td><td></td></tr>
+</table>
+<div class="note"><b>个人联想：</b>What do you wear on cold days?</div>
+<div class="note"><b>无法确认：</b>看不出衣服的价格，也看不出是什么尺码</div>
+<div class="note"><b>本单元语言点：</b>I like this... / Can I try it on?</div>
+<div class="note"><b>观察路线：</b></div>
+<table><tr><th>层级</th><th>任务要求</th></tr>
+<tr><td><b>P1</b></td><td>说出衣物名称：coat、hat、scarf、shoes、socks、shirt</td></tr>
+<tr><td><b>P2</b></td><td>用句框说 3-4 句：I can see a ___. / It is ___.</td></tr>
+<tr><td><b>P3</b></td><td>只看关键词 coat / dress / shirt / shoes / hat，说 5-6 句</td></tr>
+<tr><td><b>P4</b></td><td>按&quot;架子—鞋架—镜子前&quot;的顺序说 6-8 句，加一个 Maybe</td></tr>
+<tr><td><b>P5</b></td><td>独立说完，再回答两个追问：What do you wear in winter? What is your favourite colour for clothes?</td></tr>
+</table>
+<div class="note"><b>句框：</b>I can see a ___.<br>The ___ is ___.<br>She is trying on ___.<br>Maybe they are in a ___.</div>
+<div class="note"><b>提问阶梯：</b>What clothes can you see?<br>What colour is the shirt?<br>What is the girl doing?<br>Where do you think they are? Why?<br>What do you wear when it is cold?</div>
+<table><tr><th>维度</th><th>达标</th><th>需要支持</th></tr>
+<tr><td>事实准确</td><td>衣物名称和颜色都说对</td><td>说错名称或凭空加东西</td></tr>
+<tr><td>顺序清楚</td><td>按位置依次说</td><td>乱序</td></tr>
+<tr><td>句子完整</td><td>用 I can see / She is trying on 完整句</td><td>只说衣物单词</td></tr>
+<tr><td>推断有证据</td><td>用 Maybe 或 I think 说明理由</td><td>直接下结论</td></tr>
+</table></div></details>
+<details><summary>📖 故事复述与表达（L1–L5 支架）</summary><div class="body">
+<div class="note"><b>A Coat for Sam</b><br>Sam&#x27;s old coat is too small.<br>His mum takes him to a shop.<br>Sam tries on a blue coat.<br>It is much too big.<br>He tries a green one.<br>This one is just right.<br>Sam wears it home happily.</div>
+<div class="note"><b>中文大意：</b>山姆的旧外套太小了，妈妈带他去商店。山姆试了一件蓝外套，太大；又试了一件绿的，刚刚好。他穿着新外套高高兴兴回家了。</div>
+<table><tr><th>故事地图</th><th>内容</th></tr>
+<tr><td>人物与情境</td><td>山姆</td></tr>
+<tr><td>想要什么</td><td>想买一件合身的外套</td></tr>
+<tr><td>遇到问题</td><td>旧外套太小，新的不是太大就是太小</td></tr>
+<tr><td>如何解决</td><td>一件一件挨着试穿</td></tr>
+<tr><td>结果与变化</td><td>终于找到刚刚好的那件</td></tr>
+</table>
+<div class="note"><b>事件顺序：</b>Sam&#x27;s old coat is too small. → Mum takes him to a shop. → He tries on a blue coat. → It is too big. → He finds a green one. → He wears it home.</div>
+<div class="note"><b>排序练习（顺序已打乱）：</b>He finds a green one.<br>Sam&#x27;s old coat is too small.<br>He tries on a blue coat.<br>Mum takes him to a shop.</div>
+<div class="note"><b>关键词：</b>coat / small / shop / try on / big / right / happy</div>
+<table><tr><th>支架</th><th>做法</th></tr>
+<tr><td><b>L1</b></td><td>看着故事图，跟读关键句：Sam&#x27;s old coat is too small.</td></tr>
+<tr><td><b>L2</b></td><td>用句框补全：He tries on a ___ coat. It is too ___.</td></tr>
+<tr><td><b>L3</b></td><td>只看关键词 coat / small / shop / try on / right 说完整句</td></tr>
+<tr><td><b>L4</b></td><td>看故事地图讲一遍</td></tr>
+<tr><td><b>L5</b></td><td>只看标题独立讲，并说说自己买衣服的经历</td></tr>
+</table>
+<div class="note"><b>连接词句框：</b>First, Sam&#x27;s coat is too ___.<br>Then, his mum takes him to ___.<br>After that, he tries on ___.<br>Finally, this one is ___.</div>
+<div class="note"><b>迁移表达：</b><br>换视角：换成那件蓝外套的视角讲：I am a blue coat. I am too big for Sam.<br>说感受：山姆为什么最后高高兴兴回家？找一句证据<br>新结局：如果那件绿色的也太大，故事会怎么变？</div>
+</div></details>
+<h3>🤖 豆包陪练指令（本单元）</h3>
+<div class="prompt" id="db4">请你扮演服装店的店员，和我二年级的孩子练习&quot;买衣服&quot;。规则：1）你先说 Can I help you?，让孩子用 I want a... / I like this... 回答；2）他选好一样，你问 What size do you wear?；3）他说太大或太小时，帮他改成 It is too big. / It is too small.；4）他卡住就给中文提示和句框；5）最后让他给你介绍自己今天穿的一身衣服；6）全程中文辅助，鼓励开口，不纠错音。</div>
+<button class="copybtn" onclick='cp(document.getElementById("db4").innerText,this)'>复制这段指令</button>
+</div>
+<div class="card" id="u5">
+<h2>单元 5 · 食物与饮料</h2>
+<div class="en">Food and Drinks</div>
+<div class="goal"><b>目标：</b>会说出常见食物饮料、表达自己的喜好和需要</div>
+<div class="media">
+<div class="aud"><div class="mlabel">🎬 示例视频</div><video controls preload="none" poster="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'/%3E"><source src="media/unit05.mp4" type="video/mp4"></video></div>
+<div class="aud"><div class="mlabel">🎧 示例对话音频</div><audio controls preload="none" src="media/unit05.mp3"></audio></div>
+</div>
+<h3>🔑 核心句（关键练习）</h3><ol class="sent">
+<li>I have bread and milk for breakfast.<div class="zh">我早餐吃面包、喝牛奶。</div></li>
+<li>I like noodles. They are yummy.<div class="zh">我喜欢面条。它们很好吃。</div></li>
+<li>Can I have some juice, please?<div class="zh">我可以喝点果汁吗？</div></li>
+<li>This soup is hot. Please be careful.<div class="zh">这汤很烫。请小心。</div></li>
+<li>Fruit is good for our health.<div class="zh">水果对我们的身体好。</div></li>
+<li>I am thirsty. Can I have some water?<div class="zh">我渴了。能给我点水吗？</div></li>
+<li>The cake is sweet. I like it.<div class="zh">蛋糕很甜。我喜欢。</div></li>
+<li>What do you want for lunch?<div class="zh">你午饭想吃什么？</div></li>
+</ol>
+<h3>📚 本单元词汇</h3><div class="vocab">
+<span>rice <i>米饭</i></span>
+<span>noodles <i>面条</i></span>
+<span>soup <i>汤</i></span>
+<span>juice <i>果汁</i></span>
+<span>water <i>水</i></span>
+<span>egg <i>鸡蛋</i></span>
+<span>fruit <i>水果</i></span>
+<span>cake <i>蛋糕</i></span>
+<span>breakfast <i>早餐</i></span>
+</div>
+<details><summary>词汇例句</summary><div class="body"><ol class="sent">
+<li>I eat rice every day.</li>
+<li>I like noodles for lunch.</li>
+<li>This soup is very hot.</li>
+<li>Can I have some juice?</li>
+<li>I drink water every day.</li>
+<li>I eat one egg.</li>
+<li>Fruit is good for us.</li>
+<li>The cake is very sweet.</li>
+<li>I have breakfast at seven.</li>
+</ol></div></details>
+<h3>💬 情景对话</h3><div class="dlg">
+<div class="line"><div class="role">Dad</div>Daming, what do you want for lunch?<div class="zh">大明，你午饭想吃什么？</div></div>
+<div class="line me"><div class="role">Daming</div>I want some noodles, please.<div class="zh">我想吃面条。</div></div>
+<div class="line"><div class="role">Dad</div>OK. Do you want some soup too?<div class="zh">好的。你也想喝点汤吗？</div></div>
+<div class="line me"><div class="role">Daming</div>Yes, please. Is the soup hot?<div class="zh">好的，谢谢。汤烫吗？</div></div>
+<div class="line"><div class="role">Dad</div>Yes, it is. Please be careful.<div class="zh">烫。请小心点。</div></div>
+<div class="line me"><div class="role">Daming</div>Thank you, Dad. It is yummy.<div class="zh">谢谢爸爸。真好吃。</div></div>
+<div class="line"><div class="role">Dad</div>Would you like some fruit after lunch?<div class="zh">午饭后想吃点水果吗？</div></div>
+<div class="line me"><div class="role">Daming</div>Yes. Can I have an apple?<div class="zh">想。我能吃个苹果吗？</div></div>
+</div>
+<details><summary>🖼️ 看图说话任务（P1–P5 分层）</summary><div class="body">
+<div style="text-align:center;margin:12px 0"><img src="img/unit05.svg" alt="单元5看图说话示意图" style="max-width:100%;border:2px solid #EADFB8;border-radius:12px;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.08)"></div>
+<div class="note"><b>图片描述：</b>一张餐桌：中间摆着一碗米饭和一盘面条，右边有一碗冒着热气的汤，左边有一杯果汁，盘子旁边放着一个红苹果和一个鸡蛋。</div>
+<table><tr><th>可见事实</th><th>合理推断</th></tr>
+<tr><td>桌上有一碗米饭</td><td>Maybe the soup is hot, because there is steam above it.</td></tr>
+<tr><td>桌上有一盘面条</td><td>This meal might be for one child.</td></tr>
+<tr><td>右边有一碗冒着热气的汤</td><td></td></tr>
+<tr><td>左边有一杯果汁</td><td></td></tr>
+<tr><td>盘子旁边有一个苹果和一个鸡蛋</td><td></td></tr>
+</table>
+<div class="note"><b>个人联想：</b>What do you eat for lunch?</div>
+<div class="note"><b>无法确认：</b>看不出汤是什么味道，也看不出这顿饭是谁做的</div>
+<div class="note"><b>本单元语言点：</b>I want... / Can I have some...?</div>
+<div class="note"><b>观察路线：</b></div>
+<table><tr><th>层级</th><th>任务要求</th></tr>
+<tr><td><b>P1</b></td><td>说出食物和饮料：rice、noodles、soup、juice、water、egg</td></tr>
+<tr><td><b>P2</b></td><td>用句框说 3-4 句：I can see ___. / I want some ___.</td></tr>
+<tr><td><b>P3</b></td><td>只看关键词 rice / noodles / soup / juice / apple，说 5-6 句</td></tr>
+<tr><td><b>P4</b></td><td>按&quot;中间—左边—右边—旁边&quot;的顺序说 6-8 句，加一个 Maybe</td></tr>
+<tr><td><b>P5</b></td><td>独立说完，再回答两个追问：What do you want for lunch? Why?</td></tr>
+</table>
+<div class="note"><b>句框：</b>There is some ___ on the table.<br>I want some ___.<br>Can I have some ___, please?<br>Maybe the soup is ___.</div>
+<div class="note"><b>提问阶梯：</b>What can you see on the table?<br>Where is the juice?<br>Is the soup hot? Why do you think so?<br>What do you like to drink?<br>What do you want for dinner?</div>
+<table><tr><th>维度</th><th>达标</th><th>需要支持</th></tr>
+<tr><td>事实准确</td><td>说的都是桌上有的食物</td><td>凭空加食物</td></tr>
+<tr><td>顺序清楚</td><td>按位置依次说</td><td>乱序</td></tr>
+<tr><td>句子完整</td><td>用 I want / Can I have 完整句</td><td>只说食物单词</td></tr>
+<tr><td>推断有证据</td><td>用 Maybe 加证据</td><td>直接下结论不给理由</td></tr>
+</table></div></details>
+<details><summary>📖 故事复述与表达（L1–L5 支架）</summary><div class="body">
+<div class="note"><b>Too Full</b><br>Daming comes home very hungry.<br>He eats two bowls of rice.<br>He drinks a bowl of soup.<br>Then he eats a big apple.<br>His tummy is much too full.<br>He says, &quot;Next time I will eat slowly.&quot;</div>
+<div class="note"><b>中文大意：</b>大明回到家饿坏了。他吃了两碗饭、喝了一碗汤，又吃了一个大苹果。肚子撑得难受，他说&quot;下次我要慢慢吃&quot;。</div>
+<table><tr><th>故事地图</th><th>内容</th></tr>
+<tr><td>人物与情境</td><td>大明</td></tr>
+<tr><td>想要什么</td><td>想好好吃顿午饭</td></tr>
+<tr><td>遇到问题</td><td>太饿了，吃得又快又多</td></tr>
+<tr><td>如何解决</td><td>吃完才发现肚子撑得难受</td></tr>
+<tr><td>结果与变化</td><td>决定下次一口一口慢慢吃</td></tr>
+</table>
+<div class="note"><b>事件顺序：</b>Daming comes home very hungry. → He eats two bowls of rice. → He drinks a bowl of soup. → His tummy is too full. → He will eat slowly next time.</div>
+<div class="note"><b>排序练习（顺序已打乱）：</b>His tummy is too full.<br>Daming comes home very hungry.<br>He drinks a bowl of soup.<br>He will eat slowly next time.</div>
+<div class="note"><b>关键词：</b>hungry / rice / soup / apple / full / slowly</div>
+<table><tr><th>支架</th><th>做法</th></tr>
+<tr><td><b>L1</b></td><td>看着故事图，跟读关键句：Daming comes home very hungry.</td></tr>
+<tr><td><b>L2</b></td><td>用句框补全：He eats two bowls of ___.</td></tr>
+<tr><td><b>L3</b></td><td>只看关键词 hungry / rice / soup / apple / slowly 说完整句</td></tr>
+<tr><td><b>L4</b></td><td>看故事地图讲一遍</td></tr>
+<tr><td><b>L5</b></td><td>只看标题独立讲，并说说自己吃得最快的一次</td></tr>
+</table>
+<div class="note"><b>连接词句框：</b>First, Daming comes home ___.<br>Then, he eats ___.<br>After that, he drinks ___.<br>Finally, he will eat ___.</div>
+<div class="note"><b>迁移表达：</b><br>换视角：换成那碗汤的视角讲：I am hot soup. Please be careful with me.<br>说感受：大明为什么决定慢慢吃？找一句证据<br>新结局：如果大明先喝汤再吃饭，故事会怎么变？</div>
+</div></details>
+<h3>🤖 豆包陪练指令（本单元）</h3>
+<div class="prompt" id="db5">请你扮演家里的爸爸妈妈，和我二年级的孩子练习&quot;点餐&quot;。规则：1）你先问 What do you want for lunch?，让孩子用 I want some... 回答；2）他说完你追问 Would you like some...? 让他回答 Yes, please. 或 No, thank you.；3）他卡住就给中文提示和两个选项让他挑；4）把 noodles / rice / soup / juice 轮着练一遍；5）最后让他自己说出今天三餐各吃了什么；6）全程中文辅助，鼓励开口，不纠错音。</div>
+<button class="copybtn" onclick='cp(document.getElementById("db5").innerText,this)'>复制这段指令</button>
+</div>
+<div class="card" id="u6">
+<h2>单元 6 · 它在哪儿</h2>
+<div class="en">Where Is It?</div>
+<div class="goal"><b>目标：</b>会用方位介词说出东西在哪里、帮别人找东西</div>
+<div class="media">
+<div class="aud"><div class="mlabel">🎬 示例视频</div><video controls preload="none" poster="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'/%3E"><source src="media/unit06.mp4" type="video/mp4"></video></div>
+<div class="aud"><div class="mlabel">🎧 示例对话音频</div><audio controls preload="none" src="media/unit06.mp3"></audio></div>
+</div>
+<h3>🔑 核心句（关键练习）</h3><ol class="sent">
+<li>Where is my school bag?<div class="zh">我的书包在哪儿？</div></li>
+<li>The cat is sleeping under the table.<div class="zh">猫正在桌子下面睡觉。</div></li>
+<li>My pencil case is in my bag.<div class="zh">我的铅笔袋在我书包里。</div></li>
+<li>The ball is behind the door.<div class="zh">球在门后面。</div></li>
+<li>The library is next to the canteen.<div class="zh">图书馆在食堂旁边。</div></li>
+<li>I sit between Amy and Sam.<div class="zh">我坐在艾米和山姆中间。</div></li>
+<li>The shop is in front of our school.<div class="zh">商店在我们学校前面。</div></li>
+<li>My home is near the park.<div class="zh">我家在公园附近。</div></li>
+</ol>
+<h3>📚 本单元词汇</h3><div class="vocab">
+<span>in <i>在……里面</i></span>
+<span>on <i>在……上面</i></span>
+<span>under <i>在……下面</i></span>
+<span>behind <i>在……后面</i></span>
+<span>next to <i>在……旁边</i></span>
+<span>between <i>在……之间</i></span>
+<span>in front of <i>在……前面</i></span>
+<span>near <i>靠近</i></span>
+<span>where <i>在哪里</i></span>
+</div>
+<details><summary>词汇例句</summary><div class="body"><ol class="sent">
+<li>It is in the box.</li>
+<li>The book is on the desk.</li>
+<li>The cat is under the chair.</li>
+<li>He is behind the door.</li>
+<li>The shop is next to our school.</li>
+<li>It is between the two boxes.</li>
+<li>The garden is in front of my house.</li>
+<li>My home is near the park.</li>
+<li>Where is my school bag?</li>
+</ol></div></details>
+<h3>💬 情景对话</h3><div class="dlg">
+<div class="line"><div class="role">Mum</div>Sam, where is your school bag?<div class="zh">山姆，你的书包在哪儿？</div></div>
+<div class="line me"><div class="role">Sam</div>It is on the chair in my room.<div class="zh">在我房间的椅子上。</div></div>
+<div class="line"><div class="role">Mum</div>And where is your football?<div class="zh">那你的足球呢？</div></div>
+<div class="line me"><div class="role">Sam</div>It is under my bed, I think.<div class="zh">我想在我床底下。</div></div>
+<div class="line"><div class="role">Mum</div>Please put it in the box.<div class="zh">请把它放进箱子里。</div></div>
+<div class="line me"><div class="role">Sam</div>OK. Where is my blue coat?<div class="zh">好的。我的蓝外套在哪儿？</div></div>
+<div class="line"><div class="role">Mum</div>It is behind the living room door.<div class="zh">在客厅门后面。</div></div>
+<div class="line me"><div class="role">Sam</div>Thank you, Mum. I will put everything away.<div class="zh">谢谢妈妈。我会把东西都收好。</div></div>
+</div>
+<details><summary>🖼️ 看图说话任务（P1–P5 分层）</summary><div class="body">
+<div style="text-align:center;margin:12px 0"><img src="img/unit06.svg" alt="单元6看图说话示意图" style="max-width:100%;border:2px solid #EADFB8;border-radius:12px;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.08)"></div>
+<div class="note"><b>图片描述：</b>一间还没收拾的房间：床底下露出一个足球，书桌上摊着两本书，椅子上搭着一个书包，门后挂着一件蓝色外套，地上有一个装玩具的箱子。</div>
+<table><tr><th>可见事实</th><th>合理推断</th></tr>
+<tr><td>床底下露出一个足球</td><td>Maybe the room is not tidy, because things are everywhere.</td></tr>
+<tr><td>书桌上摊着两本书</td><td>The boy might be looking for something right now.</td></tr>
+<tr><td>椅子上搭着一个书包</td><td></td></tr>
+<tr><td>门后挂着一件蓝色外套</td><td></td></tr>
+<tr><td>地上有一个装玩具的箱子</td><td></td></tr>
+</table>
+<div class="note"><b>个人联想：</b>Where do you put your school bag at home?</div>
+<div class="note"><b>无法确认：</b>看不出房间是谁的，也看不出箱子里装了什么</div>
+<div class="note"><b>本单元语言点：</b>Where is...? / It is in / on / under...</div>
+<div class="note"><b>观察路线：</b></div>
+<table><tr><th>层级</th><th>任务要求</th></tr>
+<tr><td><b>P1</b></td><td>说出东西和位置：a ball under the bed、a bag on the chair</td></tr>
+<tr><td><b>P2</b></td><td>用句框说 3-4 句：The ___ is on / in / under the ___.</td></tr>
+<tr><td><b>P3</b></td><td>只看关键词 football / bed / books / bag / coat，说 5-6 句</td></tr>
+<tr><td><b>P4</b></td><td>按&quot;床—书桌—椅子—门—箱子&quot;的顺序说 6-8 句，加一个 Maybe</td></tr>
+<tr><td><b>P5</b></td><td>独立说完，再回答两个追问：Where is your school bag? Is your room tidy?</td></tr>
+</table>
+<div class="note"><b>句框：</b>The ___ is on the ___.<br>It is under the ___.<br>There is a ___ behind the door.<br>Maybe the room is ___.</div>
+<div class="note"><b>提问阶梯：</b>Where is the football?<br>What is on the desk?<br>Where is the blue coat?<br>Is the room tidy? How do you know?<br>Where do you put your things at home?</div>
+<table><tr><th>维度</th><th>达标</th><th>需要支持</th></tr>
+<tr><td>事实准确</td><td>方位介词都用对了</td><td>介词说反或说错</td></tr>
+<tr><td>顺序清楚</td><td>按空间顺序说</td><td>跳来跳去</td></tr>
+<tr><td>句子完整</td><td>用 It is in / on / under 完整句</td><td>只说单词</td></tr>
+<tr><td>推断有证据</td><td>用 Maybe 或 I think 说明理由</td><td>直接下结论</td></tr>
+</table></div></details>
+<details><summary>📖 故事复述与表达（L1–L5 支架）</summary><div class="body">
+<div class="note"><b>Where Is My Football?</b><br>Sam wants to play football.<br>He looks under his bed.<br>He looks behind the door.<br>His sister says, &quot;Try the box.&quot;<br>Sam opens the big box.<br>His football is right there.<br>He runs out happily.</div>
+<div class="note"><b>中文大意：</b>山姆想去踢球。他找了床底下，找了门后面。妹妹说&quot;看看箱子里&quot;，山姆打开大箱子，足球就在里面。他高高兴兴跑出去了。</div>
+<table><tr><th>故事地图</th><th>内容</th></tr>
+<tr><td>人物与情境</td><td>山姆</td></tr>
+<tr><td>想要什么</td><td>想找到足球去外面玩</td></tr>
+<tr><td>遇到问题</td><td>球不知道被放到哪儿了</td></tr>
+<tr><td>如何解决</td><td>问妹妹，然后一个地方一个地方找</td></tr>
+<tr><td>结果与变化</td><td>在箱子里找到了球</td></tr>
+</table>
+<div class="note"><b>事件顺序：</b>Sam wants to play football. → He looks under his bed. → He looks behind the door. → His sister helps him. → He finds it in the box.</div>
+<div class="note"><b>排序练习（顺序已打乱）：</b>He finds it in the box.<br>Sam wants to play football.<br>His sister helps him.<br>He looks behind the door.</div>
+<div class="note"><b>关键词：</b>football / find / bed / door / box / sister / happy</div>
+<table><tr><th>支架</th><th>做法</th></tr>
+<tr><td><b>L1</b></td><td>看着故事图，跟读关键句：Sam wants to play football.</td></tr>
+<tr><td><b>L2</b></td><td>用句框补全：He looks under his ___. He finds it in the ___.</td></tr>
+<tr><td><b>L3</b></td><td>只看关键词 football / bed / door / box / sister 说完整句</td></tr>
+<tr><td><b>L4</b></td><td>看故事地图讲一遍</td></tr>
+<tr><td><b>L5</b></td><td>只看标题独立讲，并说说自己找东西的一次经历</td></tr>
+</table>
+<div class="note"><b>连接词句框：</b>First, Sam wants to play ___.<br>Then, he looks under ___.<br>After that, his sister says, &quot;___.&quot;<br>Finally, he finds it ___.</div>
+<div class="note"><b>迁移表达：</b><br>换视角：换成那个足球的视角讲：I am in the box. Sam can not see me.<br>说感受：妹妹为什么能帮上忙？找一句证据<br>新结局：如果箱子里也没有，故事会怎么变？</div>
+</div></details>
+<h3>🤖 豆包陪练指令（本单元）</h3>
+<div class="prompt" id="db6">请你扮演孩子的妈妈，和我二年级的孩子玩&quot;找东西&quot;游戏。规则：1）你说 I can not find my... 让孩子帮你猜在哪儿，用 Is it on the...? 提问；2）你只回答 Yes, it is. 或 No, it is not.，让他自己往下问；3）他问不出来就给中文提示和句框；4）把 in / on / under / behind 四个方位轮着练一遍；5）最后让他自己说出三样东西的位置；6）全程中文辅助，鼓励开口，不纠错音。</div>
+<button class="copybtn" onclick='cp(document.getElementById("db6").innerText,this)'>复制这段指令</button>
+</div>
+<div class="card" id="u7">
+<h2>单元 7 · 运动</h2>
+<div class="en">Sports</div>
+<div class="goal"><b>目标：</b>会说出运动项目、用 can 表达会做什么</div>
+<div class="media">
+<div class="aud"><div class="mlabel">🎬 示例视频</div><video controls preload="none" poster="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'/%3E"><source src="media/unit07.mp4" type="video/mp4"></video></div>
+<div class="aud"><div class="mlabel">🎧 示例对话音频</div><audio controls preload="none" src="media/unit07.mp3"></audio></div>
+</div>
+<h3>🔑 核心句（关键练习）</h3><ol class="sent">
+<li>I play football with my friends after school.<div class="zh">我放学后和朋友踢足球。</div></li>
+<li>My favourite sport is swimming.<div class="zh">我最喜欢的运动是游泳。</div></li>
+<li>I can ride a bike very fast.<div class="zh">我骑车骑得很快。</div></li>
+<li>She can run fast and jump high.<div class="zh">她跑得快、跳得高。</div></li>
+<li>Can you play basketball? Yes, I can.<div class="zh">你会打篮球吗？会。</div></li>
+<li>Let us have a running race!<div class="zh">我们来赛跑吧！</div></li>
+<li>We skip rope at break time.<div class="zh">我们课间跳绳。</div></li>
+<li>Sports make us strong and happy.<div class="zh">运动让我们强壮又快乐。</div></li>
+</ol>
+<h3>📚 本单元词汇</h3><div class="vocab">
+<span>football <i>足球</i></span>
+<span>basketball <i>篮球</i></span>
+<span>swim <i>游泳</i></span>
+<span>run <i>跑</i></span>
+<span>jump <i>跳</i></span>
+<span>ride <i>骑</i></span>
+<span>skip <i>跳绳</i></span>
+<span>sport <i>运动</i></span>
+<span>race <i>比赛</i></span>
+</div>
+<details><summary>词汇例句</summary><div class="body"><ol class="sent">
+<li>I play football after school.</li>
+<li>He can play basketball.</li>
+<li>I can swim very well.</li>
+<li>She can run very fast.</li>
+<li>I can jump very high.</li>
+<li>I can ride a bike.</li>
+<li>We skip rope at break time.</li>
+<li>My favourite sport is swimming.</li>
+<li>Let us have a race.</li>
+</ol></div></details>
+<h3>💬 情景对话</h3><div class="dlg">
+<div class="line"><div class="role">Daming</div>Amy, can you play basketball?<div class="zh">艾米，你会打篮球吗？</div></div>
+<div class="line me"><div class="role">Amy</div>No, I can not. But I can swim.<div class="zh">不会。但是我会游泳。</div></div>
+<div class="line"><div class="role">Daming</div>I can swim. Can you ride a bike?<div class="zh">我会游泳。你会骑车吗？</div></div>
+<div class="line me"><div class="role">Amy</div>Yes, I can. I ride to school.<div class="zh">会。我骑车上学。</div></div>
+<div class="line"><div class="role">Daming</div>Cool! Let us have a race on Sunday.<div class="zh">酷！我们周日比一场吧。</div></div>
+<div class="line me"><div class="role">Amy</div>A running race or a bike race?<div class="zh">赛跑还是骑车比赛？</div></div>
+<div class="line"><div class="role">Daming</div>Let us run. I really want to win!<div class="zh">赛跑吧。我特别想赢！</div></div>
+<div class="line me"><div class="role">Amy</div>OK. Sports are fun, win or lose.<div class="zh">好呀。输赢都开心。</div></div>
+</div>
+<details><summary>🖼️ 看图说话任务（P1–P5 分层）</summary><div class="body">
+<div style="text-align:center;margin:12px 0"><img src="img/unit07.svg" alt="单元7看图说话示意图" style="max-width:100%;border:2px solid #EADFB8;border-radius:12px;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.08)"></div>
+<div class="note"><b>图片描述：</b>学校操场上：两个孩子正在跑道线上奔跑，一个男孩在旁边拍篮球，一个女孩在跳绳，一位老师站在边上看着他们笑。</div>
+<table><tr><th>可见事实</th><th>合理推断</th></tr>
+<tr><td>有两个孩子在跑道线上奔跑</td><td>Maybe they are having a PE class, because the teacher is watching them.</td></tr>
+<tr><td>一个男孩正在拍篮球</td><td>The children might be very happy and excited.</td></tr>
+<tr><td>一个女孩正在跳绳</td><td></td></tr>
+<tr><td>一位老师站在操场边上</td><td></td></tr>
+<tr><td>地上画着白色的跑道线</td><td></td></tr>
+</table>
+<div class="note"><b>个人联想：</b>What is your favourite sport? Why?</div>
+<div class="note"><b>无法确认：</b>看不出谁跑在最前面，也看不出比赛的输赢</div>
+<div class="note"><b>本单元语言点：</b>I can... / Can you...?</div>
+<div class="note"><b>观察路线：</b></div>
+<table><tr><th>层级</th><th>任务要求</th></tr>
+<tr><td><b>P1</b></td><td>说出运动名称：run、jump、football、basketball、swim、skip</td></tr>
+<tr><td><b>P2</b></td><td>用句框说 3-4 句：The boy is ___ing. / I can ___.</td></tr>
+<tr><td><b>P3</b></td><td>只看关键词 run / basketball / skip / teacher / playground，说 5-6 句</td></tr>
+<tr><td><b>P4</b></td><td>按&quot;跑道—旁边—边上&quot;的顺序说 6-8 句，加一个 Maybe</td></tr>
+<tr><td><b>P5</b></td><td>独立说完，再回答两个追问：What can you do? What is your favourite sport?</td></tr>
+</table>
+<div class="note"><b>句框：</b>The children are ___ing.<br>I can ___ very well.<br>Can you play ___?<br>Maybe they are having ___.</div>
+<div class="note"><b>提问阶梯：</b>What are the children doing?<br>Who is jumping rope?<br>What can you do in a PE class?<br>Why do you think they are happy?<br>What is your favourite sport? Why?</div>
+<table><tr><th>维度</th><th>达标</th><th>需要支持</th></tr>
+<tr><td>事实准确</td><td>说的动作和人物都对</td><td>把动作或人说错</td></tr>
+<tr><td>顺序清楚</td><td>按位置依次说</td><td>乱序</td></tr>
+<tr><td>句子完整</td><td>用 ... is ___ing / I can... 完整句</td><td>只说运动单词</td></tr>
+<tr><td>推断有证据</td><td>用 Maybe 加理由</td><td>直接下结论</td></tr>
+</table></div></details>
+<details><summary>📖 故事复述与表达（L1–L5 支架）</summary><div class="body">
+<div class="note"><b>The Slow Runner</b><br>Sam is not a fast runner.<br>He runs slowly every morning.<br>His best friend waits for him.<br>He never stops to rest.<br>One day he wins a small race.<br>He jumps up and down happily.</div>
+<div class="note"><b>中文大意：</b>山姆跑得不快。他每天早上坚持慢跑，最好的朋友一直等着他，他从不中途停下。有一天他赢了一场小比赛，高兴得又蹦又跳。</div>
+<table><tr><th>故事地图</th><th>内容</th></tr>
+<tr><td>人物与情境</td><td>山姆</td></tr>
+<tr><td>想要什么</td><td>想跑得快一点</td></tr>
+<tr><td>遇到问题</td><td>他一开始总是跑在最后</td></tr>
+<tr><td>如何解决</td><td>每天早起练习，从不放弃</td></tr>
+<tr><td>结果与变化</td><td>终于赢下了一场小比赛</td></tr>
+</table>
+<div class="note"><b>事件顺序：</b>Sam is not a fast runner. → He practises every morning. → His friend waits for him. → He never stops to rest. → He wins a small race.</div>
+<div class="note"><b>排序练习（顺序已打乱）：</b>He wins a small race.<br>Sam is not a fast runner.<br>He practises every morning.<br>His friend waits for him.</div>
+<div class="note"><b>关键词：</b>run / slow / practise / friend / never / win / happy</div>
+<table><tr><th>支架</th><th>做法</th></tr>
+<tr><td><b>L1</b></td><td>看着故事图，跟读关键句：Sam is not a fast runner.</td></tr>
+<tr><td><b>L2</b></td><td>用句框补全：He practises every ___. He never ___.</td></tr>
+<tr><td><b>L3</b></td><td>只看关键词 run / slow / practise / friend / win 说完整句</td></tr>
+<tr><td><b>L4</b></td><td>看故事地图讲一遍</td></tr>
+<tr><td><b>L5</b></td><td>只看标题独立讲，并说说自己坚持做过的一件事</td></tr>
+</table>
+<div class="note"><b>连接词句框：</b>First, Sam is a ___ runner.<br>Then, he practises every ___.<br>After that, his friend ___.<br>Finally, he wins ___.</div>
+<div class="note"><b>迁移表达：</b><br>换视角：换成那位朋友的视角讲：I wait for Sam every morning.<br>说感受：山姆最后为什么能赢？找一句证据<br>新结局：如果山姆中途放弃了，故事会怎么变？</div>
+</div></details>
+<h3>🤖 豆包陪练指令（本单元）</h3>
+<div class="prompt" id="db7">请你扮演体育课上认识的新朋友，和我二年级的孩子练习&quot;说运动&quot;。规则：1）你先问 Can you play...? 让他用 Yes, I can. / No, I can not. 回答；2）他答完你追问 What is your favourite sport? Why?；3）他卡住就给中文提示和句框 I can... / I can not...；4）把 swim / run / jump / ride a bike / play football 轮着问一遍；5）最后让他自己说一段&quot;我会什么、不会什么&quot;；6）全程中文辅助，鼓励开口，不纠错音。</div>
+<button class="copybtn" onclick='cp(document.getElementById("db7").innerText,this)'>复制这段指令</button>
+</div>
+<div class="card" id="u8">
+<h2>单元 8 · 节日</h2>
+<div class="en">Festivals</div>
+<div class="goal"><b>目标：</b>会说出常见节日的庆祝方式、送出祝福和礼物</div>
+<div class="media">
+<div class="aud"><div class="mlabel">🎬 示例视频</div><video controls preload="none" poster="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'/%3E"><source src="media/unit08.mp4" type="video/mp4"></video></div>
+<div class="aud"><div class="mlabel">🎧 示例对话音频</div><audio controls preload="none" src="media/unit08.mp3"></audio></div>
+</div>
+<h3>🔑 核心句（关键练习）</h3><ol class="sent">
+<li>My favourite festival is the Spring Festival.<div class="zh">我最喜欢的节日是春节。</div></li>
+<li>We eat dumplings with our whole family.<div class="zh">我们和全家人一起吃饺子。</div></li>
+<li>This present is for you. Happy birthday!<div class="zh">这份礼物是给你的。生日快乐！</div></li>
+<li>I make a birthday card for my mum.<div class="zh">我给妈妈做了一张生日卡片。</div></li>
+<li>Look at the red lanterns. They are beautiful.<div class="zh">看那些红灯笼。它们真漂亮。</div></li>
+<li>Make a wish and blow out the candles.<div class="zh">许个愿，把蜡烛吹灭。</div></li>
+<li>Happy New Year to you and your family!<div class="zh">祝你和你的家人新年快乐！</div></li>
+<li>We celebrate it with a big dinner.<div class="zh">我们吃一顿大餐来庆祝。</div></li>
+</ol>
+<h3>📚 本单元词汇</h3><div class="vocab">
+<span>festival <i>节日</i></span>
+<span>birthday <i>生日</i></span>
+<span>present <i>礼物</i></span>
+<span>card <i>卡片</i></span>
+<span>cake <i>蛋糕</i></span>
+<span>lantern <i>灯笼</i></span>
+<span>wish <i>愿望</i></span>
+<span>dumplings <i>饺子</i></span>
+<span>celebrate <i>庆祝</i></span>
+</div>
+<details><summary>词汇例句</summary><div class="body"><ol class="sent">
+<li>My favourite festival is the Spring Festival.</li>
+<li>My birthday is in June.</li>
+<li>This present is for you.</li>
+<li>I make a card for Mum.</li>
+<li>We eat a big cake.</li>
+<li>The red lanterns are beautiful.</li>
+<li>Please make a wish.</li>
+<li>We eat dumplings together.</li>
+<li>We celebrate it with our family.</li>
+</ol></div></details>
+<h3>💬 情景对话</h3><div class="dlg">
+<div class="line"><div class="role">Lingling</div>Amy, what is your favourite festival?<div class="zh">艾米，你最喜欢哪个节日？</div></div>
+<div class="line me"><div class="role">Amy</div>I like the Spring Festival. We eat dumplings.<div class="zh">我喜欢春节。我们吃饺子。</div></div>
+<div class="line"><div class="role">Lingling</div>I like it too. I wear new clothes!<div class="zh">我也喜欢。我会穿新衣服！</div></div>
+<div class="line me"><div class="role">Amy</div>My birthday is in June.<div class="zh">我的生日在六月。</div></div>
+<div class="line"><div class="role">Lingling</div>What do you do on your birthday?<div class="zh">你生日那天做什么？</div></div>
+<div class="line me"><div class="role">Amy</div>We eat a big cake with my family.<div class="zh">我们和家人一起吃大蛋糕。</div></div>
+<div class="line"><div class="role">Lingling</div>Do you make a wish?<div class="zh">你会许愿吗？</div></div>
+<div class="line me"><div class="role">Amy</div>Yes, I do. I always make a wish.<div class="zh">会。我总是会许愿。</div></div>
+</div>
+<details><summary>🖼️ 看图说话任务（P1–P5 分层）</summary><div class="body">
+<div style="text-align:center;margin:12px 0"><img src="img/unit08.svg" alt="单元8看图说话示意图" style="max-width:100%;border:2px solid #EADFB8;border-radius:12px;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.08)"></div>
+<div class="note"><b>图片描述：</b>一个生日会现场：桌上摆着一个插着蜡烛的大蛋糕，墙上挂着彩色拉花，桌角堆着几个包装好的礼物盒，一个女孩闭着眼睛站在蛋糕前。</div>
+<table><tr><th>可见事实</th><th>合理推断</th></tr>
+<tr><td>桌上有一个大蛋糕</td><td>Maybe it is the girl&#x27;s birthday, because there is a big cake.</td></tr>
+<tr><td>蛋糕上插着几支蜡烛</td><td>She might be making a wish right now.</td></tr>
+<tr><td>墙上挂着彩色拉花</td><td></td></tr>
+<tr><td>桌角堆着几个礼物盒</td><td></td></tr>
+<tr><td>一个女孩闭着眼睛站在蛋糕前</td><td></td></tr>
+</table>
+<div class="note"><b>个人联想：</b>What do you do on your birthday?</div>
+<div class="note"><b>无法确认：</b>看不出女孩几岁，也看不出礼物盒里装了什么</div>
+<div class="note"><b>本单元语言点：</b>Happy birthday! / This is for you.</div>
+<div class="note"><b>观察路线：</b></div>
+<table><tr><th>层级</th><th>任务要求</th></tr>
+<tr><td><b>P1</b></td><td>说出看到的东西：a cake、candles、presents、a girl</td></tr>
+<tr><td><b>P2</b></td><td>用句框说 3-4 句：There is a ___. / The girl is ___ing.</td></tr>
+<tr><td><b>P3</b></td><td>只看关键词 cake / candles / presents / wish / happy，说 5-6 句</td></tr>
+<tr><td><b>P4</b></td><td>按&quot;墙—桌子—人&quot;的顺序说 6-8 句，加一个 Maybe</td></tr>
+<tr><td><b>P5</b></td><td>独立说完，再回答两个追问：What do you do on your birthday? What present do you like?</td></tr>
+</table>
+<div class="note"><b>句框：</b>There is a ___ on the table.<br>The girl is ___ing.<br>This present is for ___.<br>Maybe she is making ___.</div>
+<div class="note"><b>提问阶梯：</b>What can you see on the table?<br>What is the girl doing?<br>Whose birthday is it? Why do you think so?<br>How does she feel? Why?<br>What do you do on your birthday?</div>
+<table><tr><th>维度</th><th>达标</th><th>需要支持</th></tr>
+<tr><td>事实准确</td><td>说的都是图里能看到的东西</td><td>凭空加图里没有的细节</td></tr>
+<tr><td>顺序清楚</td><td>按空间顺序说</td><td>乱序</td></tr>
+<tr><td>句子完整</td><td>用 There is / She is ___ing 完整句</td><td>只说单词</td></tr>
+<tr><td>推断有证据</td><td>用 Maybe 或 I think 说明理由</td><td>直接下结论</td></tr>
+</table></div></details>
+<details><summary>📖 故事复述与表达（L1–L5 支架）</summary><div class="body">
+<div class="note"><b>The Best Present</b><br>Amy wants a present for her mum.<br>At first she has no good idea.<br>Then she makes a card by hand.<br>She draws a big red heart on it.<br>Her mum opens it and hugs her.<br>She says it is the best present.</div>
+<div class="note"><b>中文大意：</b>艾米想送给妈妈一件礼物，一开始想不出好主意。后来她亲手做了一张卡片，画上一颗大红心。妈妈打开后抱住她，说这是最好的礼物。</div>
+<table><tr><th>故事地图</th><th>内容</th></tr>
+<tr><td>人物与情境</td><td>艾米</td></tr>
+<tr><td>想要什么</td><td>想送给妈妈一件特别的礼物</td></tr>
+<tr><td>遇到问题</td><td>想了很久都不知道送什么好</td></tr>
+<tr><td>如何解决</td><td>亲手做了一张卡片，画上红心</td></tr>
+<tr><td>结果与变化</td><td>妈妈特别喜欢，说这是最好的礼物</td></tr>
+</table>
+<div class="note"><b>事件顺序：</b>Amy wants a present for her mum. → She has no good idea at first. → She makes a card by hand. → She draws a big red heart. → Her mum hugs her.</div>
+<div class="note"><b>排序练习（顺序已打乱）：</b>Her mum hugs her.<br>Amy wants a present for her mum.<br>She makes a card by hand.<br>She has no good idea.</div>
+<div class="note"><b>关键词：</b>present / card / draw / heart / mum / hug / best</div>
+<table><tr><th>支架</th><th>做法</th></tr>
+<tr><td><b>L1</b></td><td>看着故事图，跟读关键句：She makes a card by hand.</td></tr>
+<tr><td><b>L2</b></td><td>用句框补全：She draws a big ___ on it.</td></tr>
+<tr><td><b>L3</b></td><td>只看关键词 present / card / draw / heart / best 说完整句</td></tr>
+<tr><td><b>L4</b></td><td>看故事地图讲一遍</td></tr>
+<tr><td><b>L5</b></td><td>只看标题独立讲，并说说自己送过什么礼物</td></tr>
+</table>
+<div class="note"><b>连接词句框：</b>First, Amy wants a present for ___.<br>Then, she has no ___.<br>After that, she makes ___.<br>Finally, her mum says it is ___.</div>
+<div class="note"><b>迁移表达：</b><br>换视角：换成妈妈的视角讲：My daughter gives me a card.<br>说感受：为什么这张卡片是最好的礼物？找一句证据<br>新结局：如果艾米是买来的礼物，故事会怎么变？</div>
+</div></details>
+<h3>🤖 豆包陪练指令（本单元）</h3>
+<div class="prompt" id="db8">请你扮演来参加生日会的小伙伴，和我二年级的孩子练习&quot;节日祝福&quot;。规则：1）你先说 Happy birthday! This present is for you. 让孩子说 Thank you.；2）再问他 What is your favourite festival? Why?；3）他答不出先给中文提示，再给句框 We eat... / We celebrate it with...；4）把生日、春节、新年轮着聊一遍；5）最后让他自己送出一句英文祝福；6）全程中文辅助，鼓励开口，不纠错音。</div>
+<button class="copybtn" onclick='cp(document.getElementById("db8").innerText,this)'>复制这段指令</button>
+</div>
+<div class="sect" id="placement"><h2>🎯 口语诊断与分级（起始层级测评）</h2>
+<div class="note"><b>测评条件：</b>二年级学生，1 对 1，12-15 分钟，中教或外教均可，用于入学分班或阶段复测</div>
+<div class="note"><b>低压力开场白（可直接念给孩子）：</b>这不是考试，说错也没关系。不知道的时候可以说 &quot;I am not sure&quot;，也可以让我换个说法再问一次。我们就是聊聊天。</div>
+<h3>六段任务</h3><table><tr><th>任务</th><th>教师指令</th><th>支架递减</th><th>观察什么</th></tr>
+<tr><td>课堂指令</td><td>Open your book. / Listen and repeat. / Point to the window.</td><td>等待→重复→示范动作</td><td>能不能听懂并执行两步指令</td></tr>
+<tr><td>个人回答</td><td>What is the weather like today?</td><td>等待→二选一→句框</td><td>能不能用完整句回答并补一句理由</td></tr>
+<tr><td>图片描述</td><td>Look at this picture. What is happening?</td><td>等待→What else?→关键词</td><td>能不能说出人物、动作、位置和一个细节</td></tr>
+<tr><td>互动问答</td><td>Can you swim? What else can you do?</td><td>等待→What else?→句框</td><td>能不能回答并反问一句</td></tr>
+<tr><td>连续表达</td><td>Tell me about your school.</td><td>等待→关键词→句框</td><td>能不能连说 4 句以上</td></tr>
+<tr><td>情景任务</td><td>同学问你图书馆怎么走，你怎么回答？</td><td>等待→角色扮演→示范</td><td>能不能完成一次完整的指路</td></tr>
+</table>
+<h3>六维表现记录（0–3 级）</h3><table><tr><th>维度</th><th>0级</th><th>1级</th><th>2级</th><th>3级</th></tr>
+<tr><td>指令理解</td><td>听不懂也不做</td><td>要看着别人做才跟着做</td><td>需要重复或示范后能做</td><td>一听就做，还能做两步</td></tr>
+<tr><td>句子完整度</td><td>只说单词</td><td>能说 2-3 个词的短语</td><td>能说简单完整句</td><td>能说带 because 的完整句</td></tr>
+<tr><td>互动回应</td><td>不回应</td><td>点头或摇头</td><td>能回答</td><td>能回答并反问一句</td></tr>
+<tr><td>连续表达</td><td>说不出</td><td>能说 1-2 句</td><td>能说 3-4 句</td><td>能说 5 句以上并有关联词</td></tr>
+<tr><td>任务完成</td><td>完不成</td><td>需要全程示范</td><td>需要部分提示</td><td>能独立完成</td></tr>
+<tr><td>独立程度</td><td>必须跟读</td><td>需要句框</td><td>需要关键词</td><td>只看图就能说</td></tr>
+</table>
+<h3>内部起始层级 S1–S5</h3><table><tr><th>层级</th><th>含义</th></tr>
+<tr><td><b>S1</b></td><td>模仿表达：主要靠示范、图片和跟读，能跟说单词和短句</td></tr>
+<tr><td><b>S2</b></td><td>句框表达：能用固定句型完成熟悉问答，如 It is rainy. / I can swim.</td></tr>
+<tr><td><b>S3</b></td><td>互动表达：能回答、提问，还能补上一句简单理由</td></tr>
+<tr><td><b>S4</b></td><td>连续表达：能围绕熟悉主题连说 4-5 句，并完成一次角色任务</td></tr>
+<tr><td><b>S5</b></td><td>迁移表达：能说明理由，并在新情境里自己组织表达</td></tr>
+</table>
+<div class="note">这是机构内部层级，用于决定"从哪里开始学"，不等于剑桥、CEFR 或校内官方等级。</div>
+<h3>前 4 课建议</h3><table><tr><th>课次</th><th>口语目标</th><th>核心任务</th><th>支架</th><th>学习证据</th></tr>
+<tr><td>第1课</td><td>会说天气和季节</td><td>用 It is... 描述四天的天气</td><td>图片 + 句框</td><td>能独立说 4 句天气句</td></tr>
+<tr><td>第2课</td><td>会介绍学校场所</td><td>用 Where is...? / It is... 完成一次问路</td><td>校园平面图</td><td>能完成 4 轮问路对话</td></tr>
+<tr><td>第3课</td><td>会表达会做什么</td><td>用 I can... / I can not... 说 3 项运动</td><td>运动图片卡</td><td>能连说 5 句</td></tr>
+<tr><td>第4课</td><td>能完成一次小播报</td><td>播报天气并给出穿衣建议</td><td>关键词卡</td><td>能在提示下完成 1 分钟播报</td></tr>
+</table>
+<div class="note"><b>给家长的说明：</b>这次是看看孩子现在&quot;能独立完成什么、需要什么帮助&quot;，不是打分，也不代表孩子的英语水平就定下来了。二年级的孩子常见的状态是：一问一答能应付，让他自己连着说就容易断。我们前 4 课重点练描述天气、校园问路、表达能力和一段小播报，4 课后会用同样的任务再看一次，重点看他是不是更少依赖句框、能不能自己往下多说一句。</div>
+</div>
+<div class="sect" id="project"><h2>🗺️ 主题口语项目</h2>
+<div class="note"><b>天气小播报员</b>（播报 / 推荐）</div>
+<div class="note"><b>真实受众：</b>班级同学（第二天要出门上课的小伙伴）</div>
+<div class="note"><b>驱动任务：</b>我们如何用英语向同学播报一周天气，并给出穿衣和活动建议，让他们知道明天该穿什么、带什么？</div>
+<div class="note"><b>最终口语作品：</b>一段 1 分钟英文天气播报：说清 3 天的天气、给出 2 条穿衣或活动建议，并回答同学的一个提问</div>
+<table><tr><th>课次</th><th>里程碑</th><th>学生口语任务</th><th>支架</th><th>阶段证据</th></tr>
+<tr><td>1</td><td>Launch</td><td>说出 6 个天气和衣物单词</td><td>图片 + 实物</td><td>能说出 6 个词</td></tr>
+<tr><td>2</td><td>Explore</td><td>听老师示范一段 40 秒播报，找出&quot;先说了什么、后说了什么&quot;</td><td>示范录音</td><td>能说出播报的 3 个步骤</td></tr>
+<tr><td>3</td><td>Language workshop</td><td>练 It is... / Please take your... / You can... 三个句框</td><td>句框 + 关键词</td><td>能用句框说 2 天天气</td></tr>
+<tr><td>4</td><td>Publish</td><td>向同学做完整播报并回答一个提问</td><td>关键词卡</td><td>完成 1 分钟播报 + 1 个问答</td></tr>
+</table>
+<h3>小组角色（人人都要开口）</h3><table><tr><th>角色</th><th>口语职责</th><th>完成证据</th></tr>
+<tr><td>reporter</td><td>负责播报 3 天天气并给建议</td><td>能完整说出 3 段播报</td></tr>
+<tr><td>note keeper</td><td>记录同伴说了几天、有没有给建议</td><td>能说出同伴的一个进步</td></tr>
+<tr><td>classmate</td><td>负责提一个问题（What can I do on Sunday?）</td><td>能提问并听懂回答</td></tr>
+</table>
+<div class="note"><b>语言支架包：</b>It is ___ on ___.<br>Please take your ___.<br>You can ___ outside.<br>Can you say it again, please?</div>
+<table><tr><th>维度</th><th>4级</th><th>3级</th><th>2级</th><th>1级</th></tr>
+<tr><td>任务完成</td><td>独立播报 3 天并给出建议</td><td>播报 3 天但需提示</td><td>只播报 1 天</td><td>只说出天气单词</td></tr>
+<tr><td>清晰表达</td><td>句子完整、同学一听就懂</td><td>基本听懂、偶尔卡壳</td><td>要重复才听懂</td><td>很难听懂</td></tr>
+<tr><td>互动回应</td><td>主动回答并补充一句</td><td>能回答</td><td>只回答一个词</td><td>不回应</td></tr>
+<tr><td>减少支架</td><td>只看关键词卡就能说</td><td>看句框能说</td><td>要老师带着说</td><td>只能跟读</td></tr>
+</table>
+<div class="note"><b>家长展示：</b>展示孩子那段 1 分钟的天气播报录音。说明这 4 次课练了什么、孩子从&quot;看句框&quot;到&quot;看关键词&quot;的变化。不夸大：这是开口练习的成果，不代表孩子的英语水平已经达到某个等级。</div>
+</div>
+<div class="sect" id="feedback"><h2>💬 口语反馈助手（孩子 / 老师 / 家长三版）</h2>
+<div class="note"><b>本次目标：</b>本单元目标：能用 It is... 描述天气，并给出一条穿衣或活动建议</div>
+<div class="note"><b>证据说明：</b>可以确认：句子是否完整、有没有用上目标句型、能不能给出建议。暂时无法判断：文字转写无法反映真实发音、语调和流利度。</div>
+<h3>给孩子的反馈</h3><table>
+<tr><th>你做到了</th><td>你今天不只说了 It is rainy.，还自己补了一句 Please take your umbrella.，这就是&quot;多说一句&quot;的样子。</td></tr>
+<tr><th>小小升级点</th><td></td></tr>
+<tr><th>示范表达</th><td>It is rainy today. Please take your umbrella, because the ground is wet.</td></tr>
+<tr><th>跟我再说一次</th><td>用这个句框再说一次：It is ___ today. Please take your ___, because ___.</td></tr>
+<tr><th>下一次目标</th><td>下一次目标：不用句框，看着窗外的天气说出三句话。</td></tr>
+</table>
+<h3>给老师的教学建议</h3><table>
+<tr><th>保留</th><td>保留：孩子愿意主动开口，还能自己往下补一句。</td></tr>
+<tr><th>优先改进</th><td>优先改进：because 引导的理由句还说不完整。</td></tr>
+<tr><th>下一课动作</th><td>下一课动作：先口头完成 because 句子，再写进播报稿。</td></tr>
+<tr><th>推荐支架</th><td>推荐支架：天气图标卡 + 理由词卡（wet / cold / hot）。</td></tr>
+<tr><th>继续观察</th><td>继续观察：在没有图片提示时，孩子还能不能说出完整句。</td></tr>
+</table>
+<h3>给家长的学习反馈</h3><table>
+<tr><th>本次任务</th><td>本次完成了&quot;播报今天的天气并给出建议&quot;这个任务。</td></tr>
+<tr><th>孩子实际说出</th><td>孩子实际说出了：It is rainy today. Please take your umbrella.</td></tr>
+<tr><th>值得肯定的变化</th><td>最值得肯定的变化：从只说一个天气词，到能连说两句并给建议。</td></tr>
+<tr><th>下一步只练</th><td>下一步只练一件事：给每条建议加一个 because 理由。</td></tr>
+</table>
+<h3>3 分钟家庭开口练习</h3><ol class="sent"></ol>
+</div>
+<div class="sect" id="prompts"><h2>🤖 豆包 AI 陪练指令包</h2>
+<div class="note">复制下面任意一条，粘贴到豆包对话框即可开始陪练。</div>
+<h3>通用指令 1</h3><div class="prompt" id="g1">请你当我孩子的英语陪练。规则：一次只说一句英文，语速放慢；孩子答对先用中文夸具体的地方，再追问一句 Why? 或 What else?；答不出先给中文提示，还不行就给完整句让他跟读两遍；每练 8 句用中文小结一次今天会说了什么；全程不批评、不纠正发音。</div>
+<button class="copybtn" onclick='cp(document.getElementById("g1").innerText,this)'>复制</button>
+<h3>通用指令 2</h3><div class="prompt" id="g2">请你扮演我孩子的同班同学，和他用英文聊天。每次只问一个问题，问完等他回答，并鼓励他回问你一句。他答不上来时，用中文给他两个选项让他挑。聊满 10 个来回后，用中文告诉我他哪些句子说得好、哪些还不会。</div>
+<button class="copybtn" onclick='cp(document.getElementById("g2").innerText,this)'>复制</button>
+<h3>通用指令 3</h3><div class="prompt" id="g3">请你当英语跟读老师。我发一句英文，你先用正常语速读一遍，再用慢速读一遍，最后用中文说意思。让孩子跟读三遍，我转述他的发音，你给一句具体的鼓励和一个小建议，不要说&quot;很好&quot;这种空话。</div>
+<button class="copybtn" onclick='cp(document.getElementById("g3").innerText,this)'>复制</button>
+<h3>通用指令 4</h3><div class="prompt" id="g4">我们来玩&quot;图片描述&quot;游戏。我描述一张图片给你，你扮演老师，用 What can you see? / Where is it? / What is happening? / Why do you think so? 依次提问，一次只问一个。孩子答不出就给关键词和句框，不要直接给答案。</div>
+<button class="copybtn" onclick='cp(document.getElementById("g4").innerText,this)'>复制</button>
+<h3>通用指令 5</h3><div class="prompt" id="g5">请你当故事复述教练。我先讲一个英文小故事，你帮孩子按 First... Then... After that... Finally... 的顺序重讲一遍，再让孩子照着说。孩子漏掉关键情节时，你用一个问题提醒他，比如 &quot;What did Sam do first?&quot;，不要直接告诉他。</div>
+<button class="copybtn" onclick='cp(document.getElementById("g5").innerText,this)'>复制</button>
+<h3>通用指令 6</h3><div class="prompt" id="g6">请你给孩子做一次单元小测。围绕本单元 8 句核心句，随机抽 5 句，你说中文让他翻译成英文，或者说英文让他翻译成中文。每答完一题给一句具体反馈，并追问一次 Why?。5 题结束后用中文总结：会了几句、哪两句还要再练、明天建议练什么。</div>
+<button class="copybtn" onclick='cp(document.getElementById("g6").innerText,this)'>复制</button>
+</div>
+<footer>本产品由 AI 辅助整理、人工审校，仅供购买者个人学习使用，请勿转售或外传。</footer>
+</div><div class="toast" id="toast"></div>
+
+<script>
+function cp(t,btn){navigator.clipboard.writeText(t).then(()=>{
+  const o=btn.textContent;btn.textContent="已复制 ✓";setTimeout(()=>btn.textContent=o,1500);
+});}
+</script>
+
+</body></html>
